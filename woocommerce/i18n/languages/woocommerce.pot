@@ -2,14 +2,14 @@
 # This file is distributed under the same license as the WooCommerce plugin.
 msgid ""
 msgstr ""
-"Project-Id-Version: WooCommerce 11.4.1\n"
+"Project-Id-Version: WooCommerce 11.4.2\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/woocommerce\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-12-17T13:31:54+00:00\n"
+"POT-Creation-Date: 2026-12-29T14:12:14+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: woocommerce\n"
@@ -10414,7 +10414,7 @@ msgid "Free"
 msgstr ""
 
 #: includes/admin/class-wc-admin-addons.php:163
-#: includes/admin/helper/class-wc-helper.php:650
+#: includes/admin/helper/class-wc-helper.php:655
 #: assets/client/admin/chunks/core-profiler.js:1
 #: assets/client/admin/chunks/marketplace.js:1
 msgid "Installed"
@@ -11274,7 +11274,7 @@ msgid "Determines the sort order of the terms on the frontend shop product pages
 msgstr ""
 
 #: includes/admin/class-wc-admin-attributes.php:392
-#: includes/admin/helper/class-wc-helper.php:447
+#: includes/admin/helper/class-wc-helper.php:452
 #: includes/admin/helper/views/html-section-account.php:3
 #: includes/admin/meta-boxes/class-wc-meta-box-order-actions.php:78
 #: src/Internal/Admin/Orders/MetaBoxes/CustomMetaBox.php:403
@@ -11316,7 +11316,7 @@ msgstr ""
 #: includes/admin/meta-boxes/class-wc-meta-box-order-data.php:514
 #: includes/admin/meta-boxes/class-wc-meta-box-order-data.php:655
 #: includes/admin/meta-boxes/views/html-variation-admin.php:20
-#: includes/admin/reports/class-wc-report-customer-list.php:163
+#: includes/admin/reports/class-wc-report-customer-list.php:172
 #: includes/admin/reports/class-wc-report-stock.php:137
 #: includes/admin/settings/views/html-admin-page-shipping-classes.php:162
 #: includes/admin/settings/views/html-admin-page-shipping-providers.php:179
@@ -12026,7 +12026,7 @@ msgstr ""
 
 #: includes/admin/class-wc-admin-menus.php:130
 #: includes/admin/views/html-admin-page-status-report.php:776
-#: includes/class-wc-install.php:2702
+#: includes/class-wc-install.php:2705
 #: includes/react-admin/connect-existing-pages.php:34
 #: src/Internal/Admin/Analytics.php:1364
 #: src/Internal/Admin/Logging/PageController.php:212
@@ -12659,7 +12659,7 @@ msgstr ""
 #: includes/admin/meta-boxes/class-wc-meta-box-order-data.php:59
 #: includes/admin/meta-boxes/class-wc-meta-box-order-data.php:131
 #: includes/class-wc-countries.php:934
-#: includes/class-wc-form-handler.php:686
+#: includes/class-wc-form-handler.php:687
 #: src/Blocks/Domain/Services/CoreCheckoutFields.php:66
 #: src/Internal/OrderWithdrawal/OrderWithdrawalFormView.php:131
 #: src/StoreApi/Schemas/V1/AbstractAddressSchema.php:47
@@ -12672,7 +12672,7 @@ msgstr ""
 #: includes/admin/meta-boxes/class-wc-meta-box-order-data.php:63
 #: includes/admin/meta-boxes/class-wc-meta-box-order-data.php:135
 #: includes/class-wc-countries.php:941
-#: includes/class-wc-form-handler.php:687
+#: includes/class-wc-form-handler.php:688
 #: src/Blocks/Domain/Services/CoreCheckoutFields.php:78
 #: src/Internal/OrderWithdrawal/OrderWithdrawalFormView.php:138
 #: src/StoreApi/Schemas/V1/AbstractAddressSchema.php:53
@@ -12697,8 +12697,8 @@ msgstr ""
 #: includes/admin/meta-boxes/class-wc-meta-box-order-data.php:71
 #: includes/admin/meta-boxes/class-wc-meta-box-order-data.php:143
 #: includes/admin/settings/class-wc-settings-general.php:137
-#: includes/rest-api/Controllers/Version2/class-wc-rest-customers-v2-controller.php:272
-#: includes/rest-api/Controllers/Version2/class-wc-rest-customers-v2-controller.php:335
+#: includes/rest-api/Controllers/Version2/class-wc-rest-customers-v2-controller.php:304
+#: includes/rest-api/Controllers/Version2/class-wc-rest-customers-v2-controller.php:367
 #: includes/rest-api/Controllers/Version2/class-wc-rest-orders-v2-controller.php:1418
 #: includes/rest-api/Controllers/Version2/class-wc-rest-orders-v2-controller.php:1481
 #: includes/rest-api/Controllers/Version3/class-wc-rest-customers-controller.php:143
@@ -12717,8 +12717,8 @@ msgstr ""
 #: includes/admin/meta-boxes/class-wc-meta-box-order-data.php:147
 #: includes/admin/settings/class-wc-settings-general.php:150
 #: includes/customizer/class-wc-shop-customizer.php:743
-#: includes/rest-api/Controllers/Version2/class-wc-rest-customers-v2-controller.php:277
-#: includes/rest-api/Controllers/Version2/class-wc-rest-customers-v2-controller.php:340
+#: includes/rest-api/Controllers/Version2/class-wc-rest-customers-v2-controller.php:309
+#: includes/rest-api/Controllers/Version2/class-wc-rest-customers-v2-controller.php:372
 #: includes/rest-api/Controllers/Version2/class-wc-rest-orders-v2-controller.php:1423
 #: includes/rest-api/Controllers/Version2/class-wc-rest-orders-v2-controller.php:1486
 #: includes/rest-api/Controllers/Version3/class-wc-rest-customers-controller.php:148
@@ -12820,7 +12820,7 @@ msgstr ""
 #: includes/admin/class-wc-admin-setup-wizard.php:2302
 #: includes/admin/meta-boxes/class-wc-meta-box-order-data.php:99
 #: includes/class-wc-countries.php:2037
-#: includes/class-wc-form-handler.php:689
+#: includes/class-wc-form-handler.php:690
 #: src/Blocks/BlockTypes/OrderConfirmation/Status.php:289
 #: src/Blocks/Domain/Services/CoreCheckoutFields.php:42
 #: src/Internal/OrderWithdrawal/Emails/OrderWithdrawalEmailDataFormatter.php:105
@@ -12850,7 +12850,7 @@ msgid "Copy"
 msgstr ""
 
 #: includes/admin/class-wc-admin-reports.php:199
-#: includes/admin/reports/class-wc-report-customer-list.php:218
+#: includes/admin/reports/class-wc-report-customer-list.php:227
 #: includes/admin/settings/class-wc-settings-advanced.php:337
 #: includes/class-wc-post-types.php:525
 #: includes/class-wc-privacy-exporters.php:76
@@ -13975,8 +13975,8 @@ msgid "Product categories for your store can be managed here. To change the orde
 msgstr ""
 
 #: includes/admin/class-wc-admin-taxonomies.php:347
-#: includes/class-wc-install.php:1720
-#: includes/class-wc-install.php:1726
+#: includes/class-wc-install.php:1723
+#: includes/class-wc-install.php:1729
 msgctxt "Default category slug"
 msgid "Uncategorized"
 msgstr ""
@@ -14186,23 +14186,23 @@ msgstr ""
 msgid "Version %s"
 msgstr ""
 
-#: includes/admin/helper/class-wc-helper-admin.php:245
+#: includes/admin/helper/class-wc-helper-admin.php:244
 msgid "Missing product ID"
 msgstr ""
 
-#: includes/admin/helper/class-wc-helper-admin.php:256
+#: includes/admin/helper/class-wc-helper-admin.php:255
 msgid "We couldn't find a preview for this product."
 msgstr ""
 
-#: includes/admin/helper/class-wc-helper-admin.php:278
+#: includes/admin/helper/class-wc-helper-admin.php:277
 msgid "API response is missing required elements, or they are in the wrong form."
 msgstr ""
 
-#: includes/admin/helper/class-wc-helper-admin.php:303
+#: includes/admin/helper/class-wc-helper-admin.php:302
 msgid "Clear WooCommerce.com cache"
 msgstr ""
 
-#: includes/admin/helper/class-wc-helper-admin.php:304
+#: includes/admin/helper/class-wc-helper-admin.php:303
 #: includes/rest-api/Controllers/Version2/class-wc-rest-system-status-tools-v2-controller.php:176
 #: includes/rest-api/Controllers/Version2/class-wc-rest-system-status-tools-v2-controller.php:185
 #: includes/rest-api/Controllers/Version2/class-wc-rest-system-status-tools-v2-controller.php:194
@@ -14213,16 +14213,16 @@ msgstr ""
 msgid "Clear"
 msgstr ""
 
-#: includes/admin/helper/class-wc-helper-admin.php:306
+#: includes/admin/helper/class-wc-helper-admin.php:305
 msgid "This tool will empty the WooCommerce.com data cache, used in WooCommerce Extensions."
 msgstr ""
 
-#: includes/admin/helper/class-wc-helper-admin.php:324
+#: includes/admin/helper/class-wc-helper-admin.php:323
 msgid "Helper cache cleared."
 msgstr ""
 
 #: includes/admin/helper/class-wc-helper-api.php:67
-#: includes/admin/helper/class-wc-helper.php:3486
+#: includes/admin/helper/class-wc-helper.php:3561
 msgid "Authentication failed. Please try again after a few minutes. If the issue persists, disconnect your store from WooCommerce.com and reconnect."
 msgstr ""
 
@@ -14393,85 +14393,85 @@ msgid "Please visit the <a href=\"%s\" target=\"_blank\">subscriptions page</a> 
 msgstr ""
 
 #. translators: %s: localized duration until the request limit resets, e.g. "5 minutes" or "3 hours".
-#: includes/admin/helper/class-wc-helper.php:192
+#: includes/admin/helper/class-wc-helper.php:197
 #, php-format
 msgid "You have exceeded the request limit. Please try again in %s."
 msgstr ""
 
-#: includes/admin/helper/class-wc-helper.php:206
+#: includes/admin/helper/class-wc-helper.php:211
 msgid "Your store could not connect to WooCommerce.com. Please try again after a few minutes. If the issue persists, check whether your server can make outgoing requests."
 msgstr ""
 
-#: includes/admin/helper/class-wc-helper.php:268
+#: includes/admin/helper/class-wc-helper.php:273
 msgid "We’re having trouble connecting to WooCommerce.com"
 msgstr ""
 
-#: includes/admin/helper/class-wc-helper.php:269
+#: includes/admin/helper/class-wc-helper.php:274
 msgid "Some subscription data may be temporarily unavailable. Please refresh the page in a few minutes to try again."
 msgstr ""
 
 #. translators: %s: version number
-#: includes/admin/helper/class-wc-helper.php:446
-#: includes/admin/helper/class-wc-helper.php:466
+#: includes/admin/helper/class-wc-helper.php:451
+#: includes/admin/helper/class-wc-helper.php:471
 #, php-format
 msgid "Version %s is <strong>available</strong>."
 msgstr ""
 
-#: includes/admin/helper/class-wc-helper.php:455
+#: includes/admin/helper/class-wc-helper.php:460
 msgid "To enable this update you need to <strong>activate</strong> this subscription."
 msgstr ""
 
-#: includes/admin/helper/class-wc-helper.php:471
+#: includes/admin/helper/class-wc-helper.php:476
 msgid "To enable this update you need to <strong>purchase</strong> a new subscription."
 msgstr ""
 
-#: includes/admin/helper/class-wc-helper.php:472
-#: includes/admin/helper/class-wc-helper.php:570
-#: includes/admin/helper/class-wc-helper.php:584
+#: includes/admin/helper/class-wc-helper.php:477
+#: includes/admin/helper/class-wc-helper.php:575
+#: includes/admin/helper/class-wc-helper.php:589
 msgid "Purchase"
 msgstr ""
 
-#: includes/admin/helper/class-wc-helper.php:481
+#: includes/admin/helper/class-wc-helper.php:486
 msgid "This subscription has expired. Contact the owner to <strong>renew</strong> the subscription to receive updates and support."
 msgstr ""
 
-#: includes/admin/helper/class-wc-helper.php:489
+#: includes/admin/helper/class-wc-helper.php:494
 msgid "This subscription has expired. Please <strong>renew</strong> to receive updates and support."
 msgstr ""
 
-#: includes/admin/helper/class-wc-helper.php:490
-#: includes/admin/helper/class-wc-helper.php:519
+#: includes/admin/helper/class-wc-helper.php:495
+#: includes/admin/helper/class-wc-helper.php:524
 #: src/Admin/PluginsHelper.php:1000
 #: src/Admin/PluginsHelper.php:1215
 #: assets/client/admin/chunks/marketplace.js:1
 msgid "Renew"
 msgstr ""
 
-#: includes/admin/helper/class-wc-helper.php:504
+#: includes/admin/helper/class-wc-helper.php:509
 msgid "Subscription is <strong>expiring</strong> soon."
 msgstr ""
 
-#: includes/admin/helper/class-wc-helper.php:505
+#: includes/admin/helper/class-wc-helper.php:510
 msgid "Enable auto-renew"
 msgstr ""
 
-#: includes/admin/helper/class-wc-helper.php:518
+#: includes/admin/helper/class-wc-helper.php:523
 msgid "This subscription is expiring soon. Please <strong>renew</strong> to continue receiving updates and support."
 msgstr ""
 
 #. translators: %s: version number
-#: includes/admin/helper/class-wc-helper.php:569
+#: includes/admin/helper/class-wc-helper.php:574
 #, php-format
 msgid "Version %s is <strong>available</strong>. To enable this update you need to <strong>purchase</strong> a new subscription."
 msgstr ""
 
 #. translators: 1: subscriptions docs 2: subscriptions docs
-#: includes/admin/helper/class-wc-helper.php:583
+#: includes/admin/helper/class-wc-helper.php:588
 #, php-format
 msgid "To receive updates and support for this extension, you need to <strong>purchase</strong> a new subscription or consolidate your extensions to one connected account by <strong><a href=\"%1$s\" title=\"Sharing Docs\">sharing</a> or <a href=\"%2$s\" title=\"Transferring Docs\">transferring</a></strong> this extension to this connected account."
 msgstr ""
 
-#: includes/admin/helper/class-wc-helper.php:647
+#: includes/admin/helper/class-wc-helper.php:652
 #: includes/admin/reports/class-wc-report-sales-by-category.php:230
 #: includes/widgets/class-wc-widget-brand-thumbnails.php:210
 #: src/Internal/Admin/Orders/ListTable.php:694
@@ -14493,7 +14493,7 @@ msgstr ""
 msgid "All"
 msgstr ""
 
-#: includes/admin/helper/class-wc-helper.php:648
+#: includes/admin/helper/class-wc-helper.php:653
 #: includes/admin/helper/views/html-main.php:143
 #: includes/admin/helper/views/html-main.php:146
 #: includes/wc-webhook-functions.php:205
@@ -14508,7 +14508,7 @@ msgstr ""
 msgid "Active"
 msgstr ""
 
-#: includes/admin/helper/class-wc-helper.php:649
+#: includes/admin/helper/class-wc-helper.php:654
 #: includes/admin/helper/views/html-main.php:153
 #: includes/admin/helper/views/html-main.php:156
 #: includes/admin/helper/views/html-main.php:163
@@ -14521,15 +14521,15 @@ msgstr ""
 msgid "Inactive"
 msgstr ""
 
-#: includes/admin/helper/class-wc-helper.php:651
+#: includes/admin/helper/class-wc-helper.php:656
 msgid "Update Available"
 msgstr ""
 
-#: includes/admin/helper/class-wc-helper.php:652
+#: includes/admin/helper/class-wc-helper.php:657
 msgid "Expiring Soon"
 msgstr ""
 
-#: includes/admin/helper/class-wc-helper.php:653
+#: includes/admin/helper/class-wc-helper.php:658
 #: assets/client/admin/chunks/marketplace.js:1
 #: assets/client/admin/wp-admin-scripts/woo-product-usage-notice.js:2
 msgid "Expired"
@@ -14537,7 +14537,7 @@ msgstr ""
 
 #. translators: 1: current item count
 #. translators: %d: downloads count
-#: includes/admin/helper/class-wc-helper.php:654
+#: includes/admin/helper/class-wc-helper.php:659
 #: includes/admin/helper/views/html-main.php:140
 #: includes/class-wc-emails.php:595
 #: includes/legacy/abstract-wc-legacy-order.php:512
@@ -14557,109 +14557,127 @@ msgstr[0] ""
 msgstr[1] ""
 
 #. translators: %s: product name
-#: includes/admin/helper/class-wc-helper.php:787
+#: includes/admin/helper/class-wc-helper.php:792
 #, php-format
 msgid "%s activated successfully. You will now receive updates for this product."
 msgstr ""
 
 #. translators: %s: product name
-#: includes/admin/helper/class-wc-helper.php:800
+#: includes/admin/helper/class-wc-helper.php:805
 #, php-format
 msgid "An error has occurred when activating %s. Please try again later."
 msgstr ""
 
 #. translators: %s: product name
-#: includes/admin/helper/class-wc-helper.php:813
+#: includes/admin/helper/class-wc-helper.php:818
 #, php-format
 msgid "Subscription for %s deactivated successfully. You will no longer receive updates for this product."
 msgstr ""
 
 #. translators: %1$s: product name, %2$s: deactivate url
-#: includes/admin/helper/class-wc-helper.php:832
+#: includes/admin/helper/class-wc-helper.php:837
 #, php-format
 msgid "Subscription for %1$s deactivated successfully. You will no longer receive updates for this product. <a href=\"%2$s\">Click here</a> if you wish to deactivate the plugin as well."
 msgstr ""
 
 #. translators: %s: product name
-#: includes/admin/helper/class-wc-helper.php:851
+#: includes/admin/helper/class-wc-helper.php:856
 #, php-format
 msgid "An error has occurred when deactivating the subscription for %s. Please try again later."
 msgstr ""
 
 #. translators: %s: product name
-#: includes/admin/helper/class-wc-helper.php:864
+#: includes/admin/helper/class-wc-helper.php:869
 #, php-format
 msgid "The extension %s has been deactivated successfully."
 msgstr ""
 
 #. translators: %1$s: product name, %2$s: plugins screen url
-#: includes/admin/helper/class-wc-helper.php:877
+#: includes/admin/helper/class-wc-helper.php:882
 #, php-format
 msgid "An error has occurred when deactivating the extension %1$s. Please proceed to the <a href=\"%2$s\">Plugins screen</a> to deactivate it manually."
 msgstr ""
 
-#: includes/admin/helper/class-wc-helper.php:886
+#: includes/admin/helper/class-wc-helper.php:891
 msgid "You have successfully connected your store to WooCommerce.com"
 msgstr ""
 
-#: includes/admin/helper/class-wc-helper.php:893
+#: includes/admin/helper/class-wc-helper.php:898
 #: includes/cli/class-wc-cli-com-command.php:124
 msgid "You have successfully disconnected your store from WooCommerce.com"
 msgstr ""
 
-#: includes/admin/helper/class-wc-helper.php:900
+#: includes/admin/helper/class-wc-helper.php:905
 msgid "Authentication and subscription caches refreshed successfully."
 msgstr ""
 
-#: includes/admin/helper/class-wc-helper.php:1375
-#: includes/admin/helper/class-wc-helper.php:1429
-#: includes/admin/helper/class-wc-helper.php:1495
+#: includes/admin/helper/class-wc-helper.php:1144
+msgid "This connection request has expired or was already used. Please connect your store again."
+msgstr ""
+
+#: includes/admin/helper/class-wc-helper.php:1145
+msgid "Connection expired"
+msgstr ""
+
+#: includes/admin/helper/class-wc-helper.php:1149
+#: includes/admin/meta-boxes/class-wc-meta-box-order-notes.php:75
+#: src/Blocks/BlockTypes/OrderConfirmation/Status.php:165
+#: assets/client/admin/app/index.js:2
+#: assets/client/admin/chunks/1792.js:1
+#: assets/client/admin/chunks/marketplace.js:1
+#: assets/client/admin/wp-admin-scripts/email-editor-integration.js:2
+msgid "Try again"
+msgstr ""
+
+#: includes/admin/helper/class-wc-helper.php:1450
+#: includes/admin/helper/class-wc-helper.php:1504
+#: includes/admin/helper/class-wc-helper.php:1570
 msgid "Subscription not found"
 msgstr ""
 
-#: includes/admin/helper/class-wc-helper.php:1406
-#: includes/admin/helper/class-wc-helper.php:1536
+#: includes/admin/helper/class-wc-helper.php:1481
+#: includes/admin/helper/class-wc-helper.php:1611
 #: src/Internal/Admin/Settings/Utils.php:388
 #: src/Internal/Admin/Settings/Utils.php:428
 msgid "Unknown error"
 msgstr ""
 
-#: includes/admin/helper/class-wc-helper.php:1996
-#: includes/admin/helper/class-wc-helper.php:2225
+#: includes/admin/helper/class-wc-helper.php:2071
+#: includes/admin/helper/class-wc-helper.php:2300
 msgid "WooCommerce.com API returned an invalid response."
 msgstr ""
 
-#: includes/admin/helper/class-wc-helper.php:2594
+#: includes/admin/helper/class-wc-helper.php:2669
 msgid "There is no subscription for this product."
 msgstr ""
 
-#: includes/admin/helper/class-wc-helper.php:2602
-#: includes/admin/helper/class-wc-helper.php:2610
+#: includes/admin/helper/class-wc-helper.php:2677
+#: includes/admin/helper/class-wc-helper.php:2685
 msgid "This subscription has no installed product to update."
 msgstr ""
 
-#: includes/admin/helper/class-wc-helper.php:2618
+#: includes/admin/helper/class-wc-helper.php:2693
 msgid "Auto-updates for this product can't be changed from here."
 msgstr ""
 
-#: includes/admin/helper/class-wc-helper.php:2623
+#: includes/admin/helper/class-wc-helper.php:2698
 msgid "The product for this subscription is no longer installed."
 msgstr ""
 
 #. translators: %1$s: helper url, %2$d: number of extensions
-#: includes/admin/helper/class-wc-helper.php:3069
+#: includes/admin/helper/class-wc-helper.php:3144
 #, php-format
 msgid "Note: You currently have <a href=\"%1$s\">%2$d paid extension</a> which should be updated first before updating WooCommerce."
 msgid_plural "Note: You currently have <a href=\"%1$s\">%2$d paid extensions</a> which should be updated first before updating WooCommerce."
 msgstr[0] ""
 msgstr[1] ""
 
-#: includes/admin/helper/class-wc-helper.php:3484
+#: includes/admin/helper/class-wc-helper.php:3559
 msgid "You have exceeded the request limit. Please try again after a few minutes."
 msgstr ""
 
 #. translators: %d: HTTP status code.
-#: includes/admin/helper/class-wc-helper.php:3490
+#: includes/admin/helper/class-wc-helper.php:3565
 #, php-format
 msgid "WooCommerce.com API returned HTTP status code %d."
 msgstr ""
@@ -15585,7 +15603,7 @@ msgstr ""
 #: src/Internal/StockNotifications/Privacy/PrivacyEraser.php:136
 #: templates/cart/cart.php:30
 #: templates/cart/cart.php:112
-#: templates/checkout/form-pay.php:27
+#: templates/checkout/form-pay.php:30
 #: templates/checkout/review-order.php:23
 #: templates/emails/email-order-details.php:120
 #: templates/myaccount/stock-notifications.php:121
@@ -15821,7 +15839,7 @@ msgid "Ship to"
 msgstr ""
 
 #: includes/admin/list-tables/class-wc-admin-list-table-orders.php:130
-#: includes/admin/reports/class-wc-report-customer-list.php:221
+#: includes/admin/reports/class-wc-report-customer-list.php:230
 #: includes/admin/reports/class-wc-report-stock.php:179
 #: includes/wc-account-functions.php:226
 #: src/Internal/Admin/Orders/ListTable.php:1052
@@ -16620,15 +16638,6 @@ msgstr ""
 msgid "Could not load order notes."
 msgstr ""
 
-#: includes/admin/meta-boxes/class-wc-meta-box-order-notes.php:75
-#: src/Blocks/BlockTypes/OrderConfirmation/Status.php:165
-#: assets/client/admin/app/index.js:2
-#: assets/client/admin/chunks/1792.js:1
-#: assets/client/admin/chunks/marketplace.js:1
-#: assets/client/admin/wp-admin-scripts/email-editor-integration.js:2
-msgid "Try again"
-msgstr ""
-
 #: includes/admin/meta-boxes/class-wc-meta-box-product-data.php:87
 #: includes/admin/meta-boxes/views/html-product-data-variations.php:103
 #: includes/admin/settings/class-wc-settings-products.php:61
@@ -16853,14 +16862,14 @@ msgstr ""
 
 #. translators: %s: Item name.
 #: includes/admin/meta-boxes/views/html-order-items.php:61
-#: includes/class-wc-form-handler.php:1079
+#: includes/class-wc-form-handler.php:1091
 #: includes/gateways/paypal/includes/class-wc-gateway-paypal-request.php:605
 #: assets/client/admin/components/index.js:2
 msgid "Item"
 msgstr ""
 
 #: includes/admin/meta-boxes/views/html-order-items.php:67
-#: templates/checkout/form-pay.php:28
+#: templates/checkout/form-pay.php:31
 msgid "Qty"
 msgstr ""
 
@@ -17260,7 +17269,7 @@ msgid "Add descriptive pieces of information that customers can use to search fo
 msgstr ""
 
 #: includes/admin/meta-boxes/views/html-product-data-attributes.php:30
-#: includes/class-wc-ajax.php:3327
+#: includes/class-wc-ajax.php:3334
 #: assets/client/admin/app/index.js:2
 msgid "Dismiss this notice."
 msgstr ""
@@ -18356,7 +18365,7 @@ msgstr ""
 msgid "Search customers"
 msgstr ""
 
-#: includes/admin/reports/class-wc-report-customer-list.php:140
+#: includes/admin/reports/class-wc-report-customer-list.php:147
 #: includes/admin/reports/class-wc-report-downloads.php:100
 #: includes/admin/reports/class-wc-report-downloads.php:180
 #: templates/myaccount/my-orders.php:63
@@ -18365,23 +18374,23 @@ msgctxt "hash before order number"
 msgid "#"
 msgstr ""
 
-#: includes/admin/reports/class-wc-report-customer-list.php:157
+#: includes/admin/reports/class-wc-report-customer-list.php:166
 msgid "Refresh stats"
 msgstr ""
 
-#: includes/admin/reports/class-wc-report-customer-list.php:169
+#: includes/admin/reports/class-wc-report-customer-list.php:178
 msgid "View orders"
 msgstr ""
 
-#: includes/admin/reports/class-wc-report-customer-list.php:183
+#: includes/admin/reports/class-wc-report-customer-list.php:192
 msgid "Link previous orders"
 msgstr ""
 
-#: includes/admin/reports/class-wc-report-customer-list.php:214
+#: includes/admin/reports/class-wc-report-customer-list.php:223
 msgid "Name (Last, First)"
 msgstr ""
 
-#: includes/admin/reports/class-wc-report-customer-list.php:215
+#: includes/admin/reports/class-wc-report-customer-list.php:224
 #: includes/class-wc-checkout.php:357
 #: src/Admin/API/Reports/Customers/Controller.php:761
 #: templates/myaccount/form-login.php:79
@@ -18390,7 +18399,7 @@ msgstr ""
 msgid "Username"
 msgstr ""
 
-#: includes/admin/reports/class-wc-report-customer-list.php:216
+#: includes/admin/reports/class-wc-report-customer-list.php:225
 #: includes/admin/settings/class-wc-settings-emails.php:545
 #: includes/admin/settings/class-wc-settings-point-of-sale.php:82
 #: src/Admin/API/Reports/Customers/Controller.php:764
@@ -18407,7 +18416,7 @@ msgstr ""
 msgid "Email"
 msgstr ""
 
-#: includes/admin/reports/class-wc-report-customer-list.php:217
+#: includes/admin/reports/class-wc-report-customer-list.php:226
 #: src/Internal/Admin/Logging/Settings.php:332
 #: src/Internal/Admin/Logging/Settings.php:366
 #: assets/client/admin/chunks/analytics-report-taxes.js:1
@@ -18415,11 +18424,11 @@ msgstr ""
 msgid "Location"
 msgstr ""
 
-#: includes/admin/reports/class-wc-report-customer-list.php:219
+#: includes/admin/reports/class-wc-report-customer-list.php:228
 msgid "Money spent"
 msgstr ""
 
-#: includes/admin/reports/class-wc-report-customer-list.php:220
+#: includes/admin/reports/class-wc-report-customer-list.php:229
 msgid "Last order"
 msgstr ""
 
@@ -18848,7 +18857,7 @@ msgid "Total sales minus shipping and tax."
 msgstr ""
 
 #: includes/admin/reports/class-wc-report-taxes-by-date.php:248
-#: templates/checkout/form-pay.php:29
+#: templates/checkout/form-pay.php:32
 msgid "Totals"
 msgstr ""
 
@@ -18887,7 +18896,7 @@ msgid "Allows customers to checkout without an account."
 msgstr ""
 
 #: includes/admin/settings/class-wc-settings-accounts.php:77
-#: includes/class-wc-download-handler.php:230
+#: includes/class-wc-download-handler.php:235
 #: src/Blocks/BlockTypes/CustomerAccount.php:391
 #: templates/auth/form-login.php:49
 #: templates/global/form-login.php:51
@@ -19283,7 +19292,7 @@ msgstr ""
 
 #: includes/admin/settings/class-wc-settings-advanced.php:350
 #: includes/class-wc-post-types.php:532
-#: src/Internal/OrderWithdrawal/OrderWithdrawalFormProcessor.php:524
+#: src/Internal/OrderWithdrawal/OrderWithdrawalFormProcessor.php:532
 msgid "View order"
 msgstr ""
 
@@ -19315,7 +19324,7 @@ msgstr ""
 #: includes/admin/settings/class-wc-settings-advanced.php:402
 #: includes/class-wc-query.php:158
 #: includes/wc-account-functions.php:111
-#: templates/checkout/form-pay.php:82
+#: templates/checkout/form-pay.php:85
 #: templates/checkout/payment.php:27
 #: templates/myaccount/form-add-payment-method.php:25
 msgid "Payment methods"
@@ -19762,7 +19771,7 @@ msgid "Preferred address autocomplete provider"
 msgstr ""
 
 #: includes/admin/settings/class-wc-settings-general.php:129
-#: src/Internal/EmailEditor/PersonalizationTags/StoreTagsProvider.php:76
+#: src/Internal/EmailEditor/PersonalizationTags/StoreTagsProvider.php:77
 msgid "Store Address"
 msgstr ""
 
@@ -20827,7 +20836,7 @@ msgid "Generate API key"
 msgstr ""
 
 #: includes/admin/settings/views/html-keys-edit.php:132
-#: includes/class-wc-ajax.php:3227
+#: includes/class-wc-ajax.php:3234
 msgid "Revoke key"
 msgstr ""
 
@@ -22667,8 +22676,8 @@ msgstr ""
 #: src/Admin/Features/Fulfillments/OrderFulfillmentsRestController.php:735
 #: src/Internal/RestApi/Routes/V4/Fulfillments/Controller.php:182
 #: src/Internal/RestApi/Routes/V4/Fulfillments/Controller.php:213
-#: src/StoreApi/Utilities/OrderAuthorizationTrait.php:29
-#: src/StoreApi/Utilities/OrderAuthorizationTrait.php:69
+#: src/StoreApi/Utilities/OrderAuthorizationTrait.php:30
+#: src/StoreApi/Utilities/OrderAuthorizationTrait.php:70
 msgid "Invalid order ID."
 msgstr ""
 
@@ -22698,48 +22707,52 @@ msgstr ""
 msgid "Permissions is missing."
 msgstr ""
 
-#: includes/class-wc-ajax.php:3165
-msgid "You do not have permission to assign API Keys to the selected user."
+#: includes/class-wc-ajax.php:3169
+msgid "You do not have permission to manage API keys for the selected user."
 msgstr ""
 
-#: includes/class-wc-ajax.php:3191
+#: includes/class-wc-ajax.php:3173
+msgid "You do not have permission to edit this API Key."
+msgstr ""
+
+#: includes/class-wc-ajax.php:3198
 msgid "API Key updated successfully."
 msgstr ""
 
-#: includes/class-wc-ajax.php:3219
+#: includes/class-wc-ajax.php:3226
 msgid "There was an error generating your API Key."
 msgstr ""
 
-#: includes/class-wc-ajax.php:3226
+#: includes/class-wc-ajax.php:3233
 msgid "API Key generated successfully. Make sure to copy your new keys now as the secret key will be hidden once you leave this page."
 msgstr ""
 
 #. translators: %s: provider name
-#: includes/class-wc-ajax.php:4632
+#: includes/class-wc-ajax.php:4639
 #, php-format
 msgid "Cannot delete \"%s\" because it is used by existing fulfillments. Remove all fulfillments using this provider first."
 msgstr ""
 
-#: includes/class-wc-ajax.php:4641
+#: includes/class-wc-ajax.php:4648
 msgid "Failed to delete the shipping provider."
 msgstr ""
 
 #. translators: %s: slug value
-#: includes/class-wc-ajax.php:4658
+#: includes/class-wc-ajax.php:4665
 #, php-format
 msgid "The slug \"%s\" is already used by a built-in shipping provider. Please choose a different slug."
 msgstr ""
 
-#: includes/class-wc-ajax.php:4677
+#: includes/class-wc-ajax.php:4684
 msgid "The tracking URL template must be a valid HTTP or HTTPS URL."
 msgstr ""
 
-#: includes/class-wc-ajax.php:4690
+#: includes/class-wc-ajax.php:4697
 msgid "The icon URL must be a valid HTTP or HTTPS URL."
 msgstr ""
 
 #. translators: %s: provider name
-#: includes/class-wc-ajax.php:4717
+#: includes/class-wc-ajax.php:4724
 #, php-format
 msgid "Could not create provider \"%s\" because its auto-generated slug conflicts with a built-in shipping provider. Please specify a different slug."
 msgstr ""
@@ -23036,7 +23049,7 @@ msgstr ""
 #. translators: %s: product name
 #. Translators: %s Product title.
 #: includes/class-wc-cart.php:878
-#: includes/class-wc-form-handler.php:1141
+#: includes/class-wc-form-handler.php:1153
 #, php-format
 msgid "You can only have 1 %s in your cart."
 msgstr ""
@@ -23051,7 +23064,7 @@ msgstr ""
 #. translators: %s: product name
 #: includes/class-wc-cart.php:930
 #: includes/shortcodes/class-wc-shortcode-checkout.php:181
-#: src/StoreApi/Utilities/OrderController.php:1290
+#: src/StoreApi/Utilities/OrderController.php:1322
 #, php-format
 msgid "Sorry, we do not have enough \"%1$s\" in stock to fulfill your order (%2$s available). We apologize for any inconvenience caused."
 msgstr ""
@@ -23063,7 +23076,7 @@ msgstr ""
 
 #. translators: 1: product link, 2: product name
 #: includes/class-wc-cart.php:1240
-#: includes/class-wc-form-handler.php:1544
+#: includes/class-wc-form-handler.php:1556
 #, php-format
 msgid "Please choose product options by visiting <a href=\"%1$s\" title=\"%2$s\">%2$s</a>."
 msgstr ""
@@ -23171,165 +23184,171 @@ msgstr ""
 msgid "Password"
 msgstr ""
 
-#: includes/class-wc-checkout.php:489
+#: includes/class-wc-checkout.php:490
 msgid "This order has already been placed."
 msgstr ""
 
-#: includes/class-wc-checkout.php:608
+#: includes/class-wc-checkout.php:592
+#: includes/class-wc-form-handler.php:887
+#: src/StoreApi/Utilities/CheckoutTrait.php:100
+msgid "Your order could not be saved. Please try again."
+msgstr ""
+
+#: includes/class-wc-checkout.php:615
 msgid "Order items could not be saved. Please try again."
 msgstr ""
 
 #. translators: ISO 3166-1 alpha-2 country code
-#: includes/class-wc-checkout.php:1273
-#: includes/class-wc-checkout.php:1395
+#: includes/class-wc-checkout.php:1282
+#: includes/class-wc-checkout.php:1404
 #, php-format
 msgid "'%s' is not a valid country code."
 msgstr ""
 
 #. translators: %s: field name
-#: includes/class-wc-checkout.php:1279
+#: includes/class-wc-checkout.php:1288
 #, php-format
 msgctxt "checkout-validation"
 msgid "Shipping %s"
 msgstr ""
 
 #. translators: %s: field name
-#: includes/class-wc-checkout.php:1283
+#: includes/class-wc-checkout.php:1292
 #, php-format
 msgctxt "checkout-validation"
 msgid "Billing %s"
 msgstr ""
 
 #. translators: %1$s: field name, %2$s finder.eircode.ie URL
-#: includes/class-wc-checkout.php:1295
+#: includes/class-wc-checkout.php:1304
 #, php-format
 msgid "%1$s is not valid. You can look up the correct Eircode <a target=\"_blank\" href=\"%2$s\">here</a>."
 msgstr ""
 
 #. translators: %s: field name
-#: includes/class-wc-checkout.php:1299
+#: includes/class-wc-checkout.php:1308
 #, php-format
 msgid "%s is not a valid postcode / ZIP."
 msgstr ""
 
 #. translators: %s: phone number
 #. translators: %s: Phone number.
-#: includes/class-wc-checkout.php:1312
-#: includes/class-wc-form-handler.php:361
+#: includes/class-wc-checkout.php:1321
+#: includes/class-wc-form-handler.php:362
 #, php-format
 msgid "%s is not a valid phone number."
 msgstr ""
 
 #. translators: %s: email address
 #. translators: %s: Email address.
-#: includes/class-wc-checkout.php:1322
-#: includes/class-wc-form-handler.php:369
+#: includes/class-wc-checkout.php:1331
+#: includes/class-wc-form-handler.php:370
 #, php-format
 msgid "%s is not a valid email address."
 msgstr ""
 
 #. translators: 1: state field 2: valid states
-#: includes/class-wc-checkout.php:1342
+#: includes/class-wc-checkout.php:1351
 #, php-format
 msgid "%1$s is not valid. Please enter one of the following: %2$s"
 msgstr ""
 
 #. translators: %s: field name
 #. translators: %s: Field name.
-#: includes/class-wc-checkout.php:1349
-#: includes/class-wc-form-handler.php:262
-#: includes/class-wc-form-handler.php:550
-#: includes/class-wc-form-handler.php:696
+#: includes/class-wc-checkout.php:1358
+#: includes/class-wc-form-handler.php:263
+#: includes/class-wc-form-handler.php:551
+#: includes/class-wc-form-handler.php:697
 #, php-format
 msgid "%s is a required field."
 msgstr ""
 
-#: includes/class-wc-checkout.php:1368
-#: includes/class-wc-form-handler.php:855
+#: includes/class-wc-checkout.php:1377
+#: includes/class-wc-form-handler.php:863
 msgid "Please read and accept the terms and conditions to proceed with your order."
 msgstr ""
 
-#: includes/class-wc-checkout.php:1387
+#: includes/class-wc-checkout.php:1396
 msgid "Please enter a billing country."
 msgstr ""
 
-#: includes/class-wc-checkout.php:1388
+#: includes/class-wc-checkout.php:1397
 msgid "This store cannot accept your order without a billing country."
 msgstr ""
 
 #. translators: %s: billing country name
 #. translators: %s country name.
-#: includes/class-wc-checkout.php:1404
-#: src/StoreApi/Utilities/OrderController.php:845
+#: includes/class-wc-checkout.php:1413
+#: src/StoreApi/Utilities/OrderController.php:877
 #, php-format
 msgid "Sorry, we do not allow orders from the provided country (%s)"
 msgstr ""
 
-#: includes/class-wc-checkout.php:1416
-#: includes/class-wc-checkout.php:1432
-#: src/StoreApi/Utilities/OrderController.php:1194
+#: includes/class-wc-checkout.php:1425
+#: includes/class-wc-checkout.php:1441
+#: src/StoreApi/Utilities/OrderController.php:1226
 msgid "Please enter an address to continue."
 msgstr ""
 
 #. translators: %1$s: shipping location prefix 'to' or 'to the', %2$s: shipping location country name
-#: includes/class-wc-checkout.php:1425
+#: includes/class-wc-checkout.php:1434
 #, php-format
 msgid "Unfortunately, <strong>we do not ship %1$s %2$s</strong>. Please enter an alternative shipping address."
 msgstr ""
 
-#: includes/class-wc-checkout.php:1438
+#: includes/class-wc-checkout.php:1447
 msgid "No shipping method has been selected. Please double check your address, or contact us if you need any help."
 msgstr ""
 
-#: includes/class-wc-checkout.php:1448
-#: includes/class-wc-form-handler.php:866
+#: includes/class-wc-checkout.php:1457
+#: includes/class-wc-form-handler.php:874
 #: assets/client/blocks/checkout.js:25
 #: assets/client/blocks/wc-block-library.js:154
 #: assets/client/blocks/wc-cart-checkout-base-frontend.js:39
 msgid "Please select a payment method."
 msgstr ""
 
-#: includes/class-wc-checkout.php:1450
-#: includes/class-wc-form-handler.php:872
-#: includes/class-wc-form-handler.php:1001
-#: includes/class-wc-form-handler.php:1025
+#: includes/class-wc-checkout.php:1459
+#: includes/class-wc-form-handler.php:880
+#: includes/class-wc-form-handler.php:1013
+#: includes/class-wc-form-handler.php:1037
 msgid "Invalid payment method."
 msgstr ""
 
-#: includes/class-wc-checkout.php:1632
+#: includes/class-wc-checkout.php:1641
 msgid "Unable to process this order. Please try again."
 msgstr ""
 
-#: includes/class-wc-checkout.php:1637
-#: src/StoreApi/Utilities/CheckoutTrait.php:104
+#: includes/class-wc-checkout.php:1648
+#: src/StoreApi/Utilities/CheckoutTrait.php:126
 msgid "This order cannot be completed without payment. Please try again."
 msgstr ""
 
-#: includes/class-wc-checkout.php:1774
+#: includes/class-wc-checkout.php:1789
 msgid "An account is already registered with your email address. <a href=\"#\" class=\"showlogin\">Please log in.</a>"
 msgstr ""
 
 #. translators: %s: shop cart url
-#: includes/class-wc-checkout.php:1876
+#: includes/class-wc-checkout.php:1891
 #, php-format
 msgid "Sorry, your session has expired. <a href=\"%s\" class=\"wc-backward\">Return to shop</a>"
 msgstr ""
 
-#: includes/class-wc-checkout.php:1887
+#: includes/class-wc-checkout.php:1902
 msgid "We were unable to process your order, please try again."
 msgstr ""
 
-#: includes/class-wc-checkout.php:1902
-#: includes/class-wc-checkout.php:1903
-#: includes/class-wc-checkout.php:1945
-#: includes/class-wc-checkout.php:1946
-#: src/StoreApi/Routes/V1/Checkout.php:1366
+#: includes/class-wc-checkout.php:1917
+#: includes/class-wc-checkout.php:1918
+#: includes/class-wc-checkout.php:1960
+#: includes/class-wc-checkout.php:1961
+#: src/StoreApi/Routes/V1/Checkout.php:1346
 #: templates/checkout/form-checkout.php:26
 #: assets/client/blocks/checkout-frontend.js:5
 msgid "You must be logged in to checkout."
 msgstr ""
 
-#: includes/class-wc-checkout.php:1978
+#: includes/class-wc-checkout.php:1993
 msgid "Unable to create order."
 msgstr ""
 
@@ -23755,17 +23774,18 @@ msgstr ""
 msgid "Coupon is not valid."
 msgstr ""
 
-#: includes/class-wc-download-handler.php:56
-#: includes/class-wc-download-handler.php:75
-#: includes/class-wc-download-handler.php:80
-#: includes/class-wc-download-handler.php:96
-#: includes/class-wc-download-handler.php:103
-#: includes/class-wc-download-handler.php:121
+#: includes/class-wc-download-handler.php:57
+#: includes/class-wc-download-handler.php:76
+#: includes/class-wc-download-handler.php:81
+#: includes/class-wc-download-handler.php:97
+#: includes/class-wc-download-handler.php:104
+#: includes/class-wc-download-handler.php:122
 msgid "Invalid download link."
 msgstr ""
 
-#: includes/class-wc-download-handler.php:191
-#: includes/class-wc-form-handler.php:1300
+#: includes/class-wc-download-handler.php:192
+#: includes/class-wc-download-handler.php:196
+#: includes/class-wc-form-handler.php:1312
 #: includes/data-stores/abstract-wc-order-data-store-cpt.php:156
 #: includes/shortcodes/class-wc-shortcode-checkout.php:277
 #: includes/shortcodes/class-wc-shortcode-my-account.php:180
@@ -23773,62 +23793,62 @@ msgstr ""
 msgid "Invalid order."
 msgstr ""
 
-#: includes/class-wc-download-handler.php:203
+#: includes/class-wc-download-handler.php:208
 msgid "Sorry, you have reached your download limit for this file"
 msgstr ""
 
-#: includes/class-wc-download-handler.php:214
+#: includes/class-wc-download-handler.php:219
 msgid "Sorry, this download has expired"
 msgstr ""
 
-#: includes/class-wc-download-handler.php:227
-#: includes/class-wc-download-handler.php:230
+#: includes/class-wc-download-handler.php:232
+#: includes/class-wc-download-handler.php:235
 msgid "You must be logged in to download files."
 msgstr ""
 
-#: includes/class-wc-download-handler.php:230
+#: includes/class-wc-download-handler.php:235
 msgid "Log in to Download Files"
 msgstr ""
 
-#: includes/class-wc-download-handler.php:233
+#: includes/class-wc-download-handler.php:238
 msgid "This is not your download link."
 msgstr ""
 
-#: includes/class-wc-download-handler.php:256
+#: includes/class-wc-download-handler.php:261
 msgid "No file defined"
 msgstr ""
 
 #. translators: %1$s contains the filepath of the digital asset.
-#: includes/class-wc-download-handler.php:433
+#: includes/class-wc-download-handler.php:438
 #, php-format
 msgid "%1$s could not be served using the X-Accel-Redirect/X-Sendfile method. A Force Download will be used instead."
 msgstr ""
 
-#: includes/class-wc-download-handler.php:561
+#: includes/class-wc-download-handler.php:566
 msgid "A file could not be completely served using the Force Download method because the response had already started."
 msgstr ""
 
 #. translators: %1$s contains the filepath of the digital asset.
-#: includes/class-wc-download-handler.php:568
+#: includes/class-wc-download-handler.php:573
 #, php-format
 msgid "%1$s could not be served using the Force Download method. A redirect will be used instead."
 msgstr ""
 
-#: includes/class-wc-download-handler.php:574
+#: includes/class-wc-download-handler.php:579
 msgid "File not found"
 msgstr ""
 
 #. translators: %1$s: output buffer handler name, %2$d: number of bytes.
-#: includes/class-wc-download-handler.php:833
+#: includes/class-wc-download-handler.php:838
 #, php-format
 msgid "Output buffer \"%1$s\" cannot be removed or cleaned, so %2$d bytes of earlier output will be sent before the downloaded file."
 msgstr ""
 
-#: includes/class-wc-download-handler.php:1025
+#: includes/class-wc-download-handler.php:1030
 msgid "Headers already sent when generating download error message."
 msgstr ""
 
-#: includes/class-wc-download-handler.php:1032
+#: includes/class-wc-download-handler.php:1037
 msgid "Go to shop"
 msgstr ""
 
@@ -23919,136 +23939,136 @@ msgstr ""
 msgid "Rated %s out of 5"
 msgstr ""
 
-#: includes/class-wc-form-handler.php:126
+#: includes/class-wc-form-handler.php:127
 msgid "This password reset key is for a different user account. Please log out and try again."
 msgstr ""
 
-#: includes/class-wc-form-handler.php:180
+#: includes/class-wc-form-handler.php:181
 msgid "Please wait a moment before requesting another link to change your password."
 msgstr ""
 
-#: includes/class-wc-form-handler.php:188
+#: includes/class-wc-form-handler.php:189
 msgid "Sorry, we were unable to resend the link. Please try again."
 msgstr ""
 
-#: includes/class-wc-form-handler.php:198
+#: includes/class-wc-form-handler.php:199
 msgid "We have emailed you a new link to change your password."
 msgstr ""
 
-#: includes/class-wc-form-handler.php:320
+#: includes/class-wc-form-handler.php:321
 msgid "Address changed successfully."
 msgstr ""
 
-#: includes/class-wc-form-handler.php:346
+#: includes/class-wc-form-handler.php:347
 msgid "Please enter a valid Eircode."
 msgstr ""
 
-#: includes/class-wc-form-handler.php:349
+#: includes/class-wc-form-handler.php:350
 #: includes/shortcodes/class-wc-shortcode-cart.php:41
 msgid "Please enter a valid postcode / ZIP."
 msgstr ""
 
-#: includes/class-wc-form-handler.php:493
-#: includes/class-wc-form-handler.php:502
+#: includes/class-wc-form-handler.php:494
+#: includes/class-wc-form-handler.php:503
 msgid "The address could not be copied. Please try again."
 msgstr ""
 
-#: includes/class-wc-form-handler.php:508
+#: includes/class-wc-form-handler.php:509
 msgid "The address could not be copied because the link you followed may have expired. Please try again."
 msgstr ""
 
-#: includes/class-wc-form-handler.php:522
+#: includes/class-wc-form-handler.php:523
 msgid "This address uses a country that is not available for the other address type. Please add the address manually."
 msgstr ""
 
-#: includes/class-wc-form-handler.php:607
+#: includes/class-wc-form-handler.php:608
 msgid "Review the copied address below, then save it."
 msgstr ""
 
-#: includes/class-wc-form-handler.php:626
+#: includes/class-wc-form-handler.php:627
 msgid "Address copied successfully."
 msgstr ""
 
-#: includes/class-wc-form-handler.php:679
+#: includes/class-wc-form-handler.php:680
 msgid "Display name cannot be changed to email address due to privacy concern."
 msgstr ""
 
-#: includes/class-wc-form-handler.php:688
+#: includes/class-wc-form-handler.php:689
 #: templates/myaccount/form-edit-account.php:44
 msgid "Display name"
 msgstr ""
 
-#: includes/class-wc-form-handler.php:703
+#: includes/class-wc-form-handler.php:704
 #: includes/wc-user-functions.php:58
 msgid "Please provide a valid email address."
 msgstr ""
 
-#: includes/class-wc-form-handler.php:705
+#: includes/class-wc-form-handler.php:706
 msgid "This email address is already registered."
 msgstr ""
 
-#: includes/class-wc-form-handler.php:711
+#: includes/class-wc-form-handler.php:712
 msgid "Please fill out all password fields."
 msgstr ""
 
-#: includes/class-wc-form-handler.php:714
+#: includes/class-wc-form-handler.php:715
 msgid "Please enter your current password."
 msgstr ""
 
-#: includes/class-wc-form-handler.php:717
+#: includes/class-wc-form-handler.php:718
 msgid "Please re-enter your password."
 msgstr ""
 
-#: includes/class-wc-form-handler.php:720
+#: includes/class-wc-form-handler.php:721
 msgid "New passwords do not match."
 msgstr ""
 
-#: includes/class-wc-form-handler.php:723
+#: includes/class-wc-form-handler.php:724
 msgid "Your current password is incorrect."
 msgstr ""
 
 #. translators: %s: Error message.
-#: includes/class-wc-form-handler.php:769
+#: includes/class-wc-form-handler.php:770
 #: src/Blocks/Domain/Services/CheckoutFieldsFrontend.php:250
 #, php-format
 msgid "An error occurred while saving account details: %s"
 msgstr ""
 
-#: includes/class-wc-form-handler.php:786
+#: includes/class-wc-form-handler.php:787
 msgid "Account details changed successfully."
 msgstr ""
 
 #. translators: %d number of seconds
-#: includes/class-wc-form-handler.php:936
+#: includes/class-wc-form-handler.php:948
 #, php-format
 msgid "You cannot add a new payment method so soon after the previous one. Please wait for %d second."
 msgid_plural "You cannot add a new payment method so soon after the previous one. Please wait for %d seconds."
 msgstr[0] ""
 msgstr[1] ""
 
-#: includes/class-wc-form-handler.php:960
+#: includes/class-wc-form-handler.php:972
 msgid "Invalid payment gateway."
 msgstr ""
 
-#: includes/class-wc-form-handler.php:973
+#: includes/class-wc-form-handler.php:985
 msgid "Payment method successfully added."
 msgstr ""
 
-#: includes/class-wc-form-handler.php:977
+#: includes/class-wc-form-handler.php:989
 msgid "Unable to add payment method to your account."
 msgstr ""
 
-#: includes/class-wc-form-handler.php:1004
+#: includes/class-wc-form-handler.php:1016
 msgid "Payment method deleted."
 msgstr ""
 
-#: includes/class-wc-form-handler.php:1028
+#: includes/class-wc-form-handler.php:1040
 msgid "This payment method was successfully set as your default."
 msgstr ""
 
 #. translators: %s: Item name.
 #. translators: %s: product name
-#: includes/class-wc-form-handler.php:1079
+#: includes/class-wc-form-handler.php:1091
 #: includes/wc-cart-functions.php:126
 #: src/Blocks/Domain/Services/CheckoutLink.php:272
 #, php-format
@@ -24057,50 +24077,50 @@ msgid "&ldquo;%s&rdquo;"
 msgstr ""
 
 #. Translators: %s Product title.
-#: includes/class-wc-form-handler.php:1084
-#: includes/class-wc-form-handler.php:1088
+#: includes/class-wc-form-handler.php:1096
+#: includes/class-wc-form-handler.php:1100
 #, php-format
 msgid "%s removed."
 msgstr ""
 
-#: includes/class-wc-form-handler.php:1085
+#: includes/class-wc-form-handler.php:1097
 msgid "Undo?"
 msgstr ""
 
-#: includes/class-wc-form-handler.php:1176
+#: includes/class-wc-form-handler.php:1188
 msgid "Cart updated."
 msgstr ""
 
-#: includes/class-wc-form-handler.php:1291
+#: includes/class-wc-form-handler.php:1303
 msgid "Order cancelled by customer."
 msgstr ""
 
-#: includes/class-wc-form-handler.php:1293
+#: includes/class-wc-form-handler.php:1305
 msgid "Your order was cancelled."
 msgstr ""
 
-#: includes/class-wc-form-handler.php:1298
+#: includes/class-wc-form-handler.php:1310
 msgid "Your order can no longer be cancelled. Please contact us if you need assistance."
 msgstr ""
 
-#: includes/class-wc-form-handler.php:1491
+#: includes/class-wc-form-handler.php:1503
 msgid "Please choose the quantity of items you wish to add to your cart&hellip;"
 msgstr ""
 
-#: includes/class-wc-form-handler.php:1499
+#: includes/class-wc-form-handler.php:1511
 msgid "Please choose a product to add to your cart&hellip;"
 msgstr ""
 
 #. translators: 1: product name
-#: includes/class-wc-form-handler.php:1541
+#: includes/class-wc-form-handler.php:1553
 #, php-format
 msgid "Please choose product options for %1$s."
 msgstr ""
 
-#: includes/class-wc-form-handler.php:1589
-#: includes/class-wc-form-handler.php:1593
-#: includes/class-wc-form-handler.php:1731
-#: includes/class-wc-form-handler.php:1765
+#: includes/class-wc-form-handler.php:1601
+#: includes/class-wc-form-handler.php:1605
+#: includes/class-wc-form-handler.php:1743
+#: includes/class-wc-form-handler.php:1777
 #: assets/client/blocks/active-filters-frontend.js:1
 #: assets/client/blocks/all-products-frontend.js:1
 #: assets/client/blocks/attribute-filter-frontend.js:1
@@ -24118,27 +24138,27 @@ msgstr ""
 msgid "Error:"
 msgstr ""
 
-#: includes/class-wc-form-handler.php:1593
+#: includes/class-wc-form-handler.php:1605
 msgid "Username is required."
 msgstr ""
 
-#: includes/class-wc-form-handler.php:1679
+#: includes/class-wc-form-handler.php:1691
 msgid "Please enter your password."
 msgstr ""
 
-#: includes/class-wc-form-handler.php:1683
+#: includes/class-wc-form-handler.php:1695
 msgid "Passwords do not match."
 msgstr ""
 
-#: includes/class-wc-form-handler.php:1714
+#: includes/class-wc-form-handler.php:1726
 msgid "Registration is disabled."
 msgstr ""
 
-#: includes/class-wc-form-handler.php:1743
+#: includes/class-wc-form-handler.php:1755
 msgid "Your account was created successfully and a password has been sent to your email address."
 msgstr ""
 
-#: includes/class-wc-form-handler.php:1745
+#: includes/class-wc-form-handler.php:1757
 msgid "Your account was created successfully. Your login details have been sent to your email address."
 msgstr ""
 
@@ -24216,130 +24236,130 @@ msgstr ""
 msgid "Please enter a stronger password."
 msgstr ""
 
-#: includes/class-wc-install.php:1135
+#: includes/class-wc-install.php:1138
 msgid "Monthly"
 msgstr ""
 
-#: includes/class-wc-install.php:1139
+#: includes/class-wc-install.php:1142
 msgid "Every 15 Days"
 msgstr ""
 
-#: includes/class-wc-install.php:1222
+#: includes/class-wc-install.php:1225
 msgctxt "Page slug"
 msgid "shop"
 msgstr ""
 
-#: includes/class-wc-install.php:1223
+#: includes/class-wc-install.php:1226
 msgctxt "Page title"
 msgid "Shop"
 msgstr ""
 
-#: includes/class-wc-install.php:1227
+#: includes/class-wc-install.php:1230
 msgctxt "Page slug"
 msgid "cart"
 msgstr ""
 
-#: includes/class-wc-install.php:1228
+#: includes/class-wc-install.php:1231
 msgctxt "Page title"
 msgid "Cart"
 msgstr ""
 
-#: includes/class-wc-install.php:1232
+#: includes/class-wc-install.php:1235
 msgctxt "Page slug"
 msgid "checkout"
 msgstr ""
 
-#: includes/class-wc-install.php:1233
+#: includes/class-wc-install.php:1236
 msgctxt "Page title"
 msgid "Checkout"
 msgstr ""
 
-#: includes/class-wc-install.php:1237
+#: includes/class-wc-install.php:1240
 msgctxt "Page slug"
 msgid "my-account"
 msgstr ""
 
-#: includes/class-wc-install.php:1238
+#: includes/class-wc-install.php:1241
 msgctxt "Page title"
 msgid "My account"
 msgstr ""
 
-#: includes/class-wc-install.php:1242
+#: includes/class-wc-install.php:1245
 msgctxt "Page slug"
 msgid "refund_returns"
 msgstr ""
 
-#: includes/class-wc-install.php:1243
+#: includes/class-wc-install.php:1246
 msgctxt "Page title"
 msgid "Refund and Returns Policy"
 msgstr ""
 
-#: includes/class-wc-install.php:1313
+#: includes/class-wc-install.php:1316
 msgid "Reduced rate"
 msgstr ""
 
-#: includes/class-wc-install.php:1314
+#: includes/class-wc-install.php:1317
 msgid "Zero rate"
 msgstr ""
 
 #. translators: user role
-#: includes/class-wc-install.php:2417
+#: includes/class-wc-install.php:2420
 msgctxt "User role"
 msgid "Customer"
 msgstr ""
 
 #. translators: user role
-#: includes/class-wc-install.php:2419
+#: includes/class-wc-install.php:2422
 msgctxt "User role"
 msgid "Shop manager"
 msgstr ""
 
-#: includes/class-wc-install.php:2702
+#: includes/class-wc-install.php:2705
 msgid "View WooCommerce settings"
 msgstr ""
 
-#: includes/class-wc-install.php:2750
+#: includes/class-wc-install.php:2753
 msgid "View WooCommerce documentation"
 msgstr ""
 
-#: includes/class-wc-install.php:2750
+#: includes/class-wc-install.php:2753
 msgid "Docs"
 msgstr ""
 
-#: includes/class-wc-install.php:2751
+#: includes/class-wc-install.php:2754
 msgid "View WooCommerce API docs"
 msgstr ""
 
-#: includes/class-wc-install.php:2751
+#: includes/class-wc-install.php:2754
 msgid "API docs"
 msgstr ""
 
-#: includes/class-wc-install.php:2752
+#: includes/class-wc-install.php:2755
 msgid "Visit community forums"
 msgstr ""
 
-#: includes/class-wc-install.php:2752
+#: includes/class-wc-install.php:2755
 msgid "Community support"
 msgstr ""
 
-#: includes/class-wc-install.php:2756
+#: includes/class-wc-install.php:2759
 msgid "Visit premium customer support"
 msgstr ""
 
-#: includes/class-wc-install.php:2756
+#: includes/class-wc-install.php:2759
 msgid "Premium support"
 msgstr ""
 
 #. translators: 1: plugin name, 2: error message, 3: URL to install plugin manually.
 #. translators: 1: theme slug, 2: error message, 3: URL to install theme manually.
-#: includes/class-wc-install.php:2891
-#: includes/class-wc-install.php:3007
+#: includes/class-wc-install.php:2894
+#: includes/class-wc-install.php:3010
 #, php-format
 msgid "%1$s could not be installed (%2$s). <a href=\"%3$s\">Please install it manually by clicking here.</a>"
 msgstr ""
 
 #. translators: 1: plugin name, 2: URL to WP plugin page.
-#: includes/class-wc-install.php:2924
+#: includes/class-wc-install.php:2927
 #, php-format
 msgid "%1$s was installed but could not be activated. <a href=\"%2$s\">Please activate it manually by clicking here.</a>"
 msgstr ""
@@ -25217,149 +25237,149 @@ msgid_plural "Failed <span class=\"count\">(%s)</span>"
 msgstr[0] ""
 msgstr[1] ""
 
-#: includes/class-wc-privacy-erasers.php:38
+#: includes/class-wc-privacy-erasers.php:40
 msgid "Removed customer email from coupon usage records"
 msgstr ""
 
-#: includes/class-wc-privacy-erasers.php:56
+#: includes/class-wc-privacy-erasers.php:58
 #: includes/class-wc-privacy-exporters.php:185
 msgid "Billing First Name"
 msgstr ""
 
-#: includes/class-wc-privacy-erasers.php:57
+#: includes/class-wc-privacy-erasers.php:59
 #: includes/class-wc-privacy-exporters.php:186
 msgid "Billing Last Name"
 msgstr ""
 
-#: includes/class-wc-privacy-erasers.php:58
+#: includes/class-wc-privacy-erasers.php:60
 #: includes/class-wc-privacy-exporters.php:187
 msgid "Billing Company"
 msgstr ""
 
-#: includes/class-wc-privacy-erasers.php:59
+#: includes/class-wc-privacy-erasers.php:61
 #: includes/class-wc-privacy-exporters.php:188
 msgid "Billing Address 1"
 msgstr ""
 
-#: includes/class-wc-privacy-erasers.php:60
+#: includes/class-wc-privacy-erasers.php:62
 #: includes/class-wc-privacy-exporters.php:189
 msgid "Billing Address 2"
 msgstr ""
 
-#: includes/class-wc-privacy-erasers.php:61
+#: includes/class-wc-privacy-erasers.php:63
 #: includes/class-wc-privacy-exporters.php:190
 msgid "Billing City"
 msgstr ""
 
-#: includes/class-wc-privacy-erasers.php:62
+#: includes/class-wc-privacy-erasers.php:64
 #: includes/class-wc-privacy-exporters.php:191
 msgid "Billing Postal/Zip Code"
 msgstr ""
 
-#: includes/class-wc-privacy-erasers.php:63
+#: includes/class-wc-privacy-erasers.php:65
 #: includes/class-wc-privacy-exporters.php:192
 msgid "Billing State"
 msgstr ""
 
-#: includes/class-wc-privacy-erasers.php:64
+#: includes/class-wc-privacy-erasers.php:66
 #: includes/class-wc-privacy-exporters.php:193
 msgid "Billing Country / Region"
 msgstr ""
 
-#: includes/class-wc-privacy-erasers.php:65
+#: includes/class-wc-privacy-erasers.php:67
 #: includes/class-wc-privacy-exporters.php:194
 msgid "Billing Phone Number"
 msgstr ""
 
-#: includes/class-wc-privacy-erasers.php:66
+#: includes/class-wc-privacy-erasers.php:68
 #: includes/class-wc-privacy-exporters.php:195
 #: includes/class-wc-privacy-exporters.php:260
 msgid "Email Address"
 msgstr ""
 
-#: includes/class-wc-privacy-erasers.php:67
+#: includes/class-wc-privacy-erasers.php:69
 #: includes/class-wc-privacy-exporters.php:196
 msgid "Shipping First Name"
 msgstr ""
 
-#: includes/class-wc-privacy-erasers.php:68
+#: includes/class-wc-privacy-erasers.php:70
 #: includes/class-wc-privacy-exporters.php:197
 msgid "Shipping Last Name"
 msgstr ""
 
-#: includes/class-wc-privacy-erasers.php:69
+#: includes/class-wc-privacy-erasers.php:71
 #: includes/class-wc-privacy-exporters.php:198
 msgid "Shipping Company"
 msgstr ""
 
-#: includes/class-wc-privacy-erasers.php:70
+#: includes/class-wc-privacy-erasers.php:72
 #: includes/class-wc-privacy-exporters.php:199
 msgid "Shipping Address 1"
 msgstr ""
 
-#: includes/class-wc-privacy-erasers.php:71
+#: includes/class-wc-privacy-erasers.php:73
 #: includes/class-wc-privacy-exporters.php:200
 msgid "Shipping Address 2"
 msgstr ""
 
-#: includes/class-wc-privacy-erasers.php:72
+#: includes/class-wc-privacy-erasers.php:74
 #: includes/class-wc-privacy-exporters.php:201
 msgid "Shipping City"
 msgstr ""
 
-#: includes/class-wc-privacy-erasers.php:73
+#: includes/class-wc-privacy-erasers.php:75
 #: includes/class-wc-privacy-exporters.php:202
 msgid "Shipping Postal/Zip Code"
 msgstr ""
 
-#: includes/class-wc-privacy-erasers.php:74
+#: includes/class-wc-privacy-erasers.php:76
 #: includes/class-wc-privacy-exporters.php:203
 msgid "Shipping State"
 msgstr ""
 
-#: includes/class-wc-privacy-erasers.php:75
+#: includes/class-wc-privacy-erasers.php:77
 #: includes/class-wc-privacy-exporters.php:204
 msgid "Shipping Country / Region"
 msgstr ""
 
-#: includes/class-wc-privacy-erasers.php:76
+#: includes/class-wc-privacy-erasers.php:78
 #: includes/class-wc-privacy-exporters.php:205
 #: includes/class-wc-privacy-exporters.php:261
 msgid "Shipping Phone Number"
 msgstr ""
 
 #. Translators: %s Prop name.
-#: includes/class-wc-privacy-erasers.php:97
+#: includes/class-wc-privacy-erasers.php:99
 #, php-format
 msgid "Removed customer \"%s\""
 msgstr ""
 
 #. Translators: %s Order number.
-#: includes/class-wc-privacy-erasers.php:153
+#: includes/class-wc-privacy-erasers.php:155
 #, php-format
 msgid "Removed personal data from order %s."
 msgstr ""
 
 #. Translators: %s Order number.
-#: includes/class-wc-privacy-erasers.php:157
+#: includes/class-wc-privacy-erasers.php:159
 #, php-format
 msgid "Personal data within order %s has been retained."
 msgstr ""
 
-#: includes/class-wc-privacy-erasers.php:210
+#: includes/class-wc-privacy-erasers.php:212
 msgid "Removed access to downloadable files."
 msgstr ""
 
-#: includes/class-wc-privacy-erasers.php:214
+#: includes/class-wc-privacy-erasers.php:216
 msgid "Customer download permissions have been retained."
 msgstr ""
 
-#: includes/class-wc-privacy-erasers.php:368
+#: includes/class-wc-privacy-erasers.php:371
 msgid "Personal data removed."
 msgstr ""
 
 #. Translators: %s Prop name.
-#: includes/class-wc-privacy-erasers.php:415
+#: includes/class-wc-privacy-erasers.php:418
 #, php-format
 msgid "Removed payment token \"%d\""
 msgstr ""
@@ -25797,19 +25817,23 @@ msgstr ""
 msgid "Invalid nonce - nonce has already been used."
 msgstr ""
 
-#: includes/class-wc-rest-authentication.php:799
+#: includes/class-wc-rest-authentication.php:755
+msgid "Invalid nonce - nonce could not be recorded."
+msgstr ""
+
+#: includes/class-wc-rest-authentication.php:827
 msgid "The API key provided does not have read permissions."
 msgstr ""
 
-#: includes/class-wc-rest-authentication.php:807
+#: includes/class-wc-rest-authentication.php:835
 msgid "The API key provided does not have write permissions."
 msgstr ""
 
-#: includes/class-wc-rest-authentication.php:814
+#: includes/class-wc-rest-authentication.php:842
 msgid "Unknown request method."
 msgstr ""
 
-#: includes/class-wc-rest-authentication.php:886
+#: includes/class-wc-rest-authentication.php:914
 msgid "WooCommerce API. Use a consumer key in the username field and a consumer secret in the password field."
 msgstr ""
 
@@ -28396,7 +28420,7 @@ msgstr ""
 #: includes/rest-api/Controllers/Version1/class-wc-rest-coupons-v1-controller.php:84
 #: includes/rest-api/Controllers/Version1/class-wc-rest-customer-downloads-v1-controller.php:48
 #: includes/rest-api/Controllers/Version1/class-wc-rest-customers-v1-controller.php:88
-#: includes/rest-api/Controllers/Version1/class-wc-rest-customers-v1-controller.php:756
+#: includes/rest-api/Controllers/Version1/class-wc-rest-customers-v1-controller.php:758
 #: includes/rest-api/Controllers/Version1/class-wc-rest-order-notes-v1-controller.php:82
 #: includes/rest-api/Controllers/Version1/class-wc-rest-order-notes-v1-controller.php:402
 #: includes/rest-api/Controllers/Version1/class-wc-rest-order-refunds-v1-controller.php:87
@@ -28422,7 +28446,7 @@ msgstr ""
 #: includes/rest-api/Controllers/Version1/class-wc-rest-webhooks-v1-controller.php:88
 #: includes/rest-api/Controllers/Version1/class-wc-rest-webhooks-v1-controller.php:648
 #: includes/rest-api/Controllers/Version2/class-wc-rest-coupons-v2-controller.php:88
-#: includes/rest-api/Controllers/Version2/class-wc-rest-customers-v2-controller.php:181
+#: includes/rest-api/Controllers/Version2/class-wc-rest-customers-v2-controller.php:213
 #: includes/rest-api/Controllers/Version2/class-wc-rest-order-notes-v2-controller.php:167
 #: includes/rest-api/Controllers/Version2/class-wc-rest-order-refunds-v2-controller.php:100
 #: includes/rest-api/Controllers/Version2/class-wc-rest-order-refunds-v2-controller.php:381
@@ -28911,98 +28935,98 @@ msgstr ""
 msgid "The resource cannot be deleted."
 msgstr ""
 
-#: includes/rest-api/Controllers/Version1/class-wc-rest-customers-v1-controller.php:762
-#: includes/rest-api/Controllers/Version2/class-wc-rest-customers-v2-controller.php:193
+#: includes/rest-api/Controllers/Version1/class-wc-rest-customers-v1-controller.php:764
+#: includes/rest-api/Controllers/Version2/class-wc-rest-customers-v2-controller.php:225
 #: includes/rest-api/Controllers/Version3/class-wc-rest-customers-controller.php:64
 #: src/Internal/RestApi/Routes/V4/Customers/CustomerSchema.php:49
 msgid "The date the customer was created, as GMT."
 msgstr ""
 
-#: includes/rest-api/Controllers/Version1/class-wc-rest-customers-v1-controller.php:768
-#: includes/rest-api/Controllers/Version2/class-wc-rest-customers-v2-controller.php:205
+#: includes/rest-api/Controllers/Version1/class-wc-rest-customers-v1-controller.php:770
+#: includes/rest-api/Controllers/Version2/class-wc-rest-customers-v2-controller.php:237
 #: includes/rest-api/Controllers/Version3/class-wc-rest-customers-controller.php:76
 #: src/Internal/RestApi/Routes/V4/Customers/CustomerSchema.php:61
 msgid "The date the customer was last modified, as GMT."
 msgstr ""
 
-#: includes/rest-api/Controllers/Version1/class-wc-rest-customers-v1-controller.php:774
-#: includes/rest-api/Controllers/Version2/class-wc-rest-customers-v2-controller.php:211
+#: includes/rest-api/Controllers/Version1/class-wc-rest-customers-v1-controller.php:776
+#: includes/rest-api/Controllers/Version2/class-wc-rest-customers-v2-controller.php:243
 #: includes/rest-api/Controllers/Version3/class-wc-rest-customers-controller.php:82
 #: src/Internal/RestApi/Routes/V4/Customers/CustomerSchema.php:67
 msgid "The email address for the customer."
 msgstr ""
 
-#: includes/rest-api/Controllers/Version1/class-wc-rest-customers-v1-controller.php:780
-#: includes/rest-api/Controllers/Version2/class-wc-rest-customers-v2-controller.php:217
+#: includes/rest-api/Controllers/Version1/class-wc-rest-customers-v1-controller.php:782
+#: includes/rest-api/Controllers/Version2/class-wc-rest-customers-v2-controller.php:249
 #: includes/rest-api/Controllers/Version3/class-wc-rest-customers-controller.php:88
 #: src/Internal/RestApi/Routes/V4/Customers/CustomerSchema.php:73
 msgid "Customer first name."
 msgstr ""
 
-#: includes/rest-api/Controllers/Version1/class-wc-rest-customers-v1-controller.php:788
-#: includes/rest-api/Controllers/Version2/class-wc-rest-customers-v2-controller.php:225
+#: includes/rest-api/Controllers/Version1/class-wc-rest-customers-v1-controller.php:790
+#: includes/rest-api/Controllers/Version2/class-wc-rest-customers-v2-controller.php:257
 #: includes/rest-api/Controllers/Version3/class-wc-rest-customers-controller.php:96
 #: src/Internal/RestApi/Routes/V4/Customers/CustomerSchema.php:81
 msgid "Customer last name."
 msgstr ""
 
-#: includes/rest-api/Controllers/Version1/class-wc-rest-customers-v1-controller.php:796
-#: includes/rest-api/Controllers/Version2/class-wc-rest-customers-v2-controller.php:239
+#: includes/rest-api/Controllers/Version1/class-wc-rest-customers-v1-controller.php:798
+#: includes/rest-api/Controllers/Version2/class-wc-rest-customers-v2-controller.php:271
 #: includes/rest-api/Controllers/Version3/class-wc-rest-customers-controller.php:110
 #: src/Internal/RestApi/Routes/V4/Customers/CustomerSchema.php:95
 msgid "Customer login name."
 msgstr ""
 
-#: includes/rest-api/Controllers/Version1/class-wc-rest-customers-v1-controller.php:804
-#: includes/rest-api/Controllers/Version2/class-wc-rest-customers-v2-controller.php:247
+#: includes/rest-api/Controllers/Version1/class-wc-rest-customers-v1-controller.php:806
+#: includes/rest-api/Controllers/Version2/class-wc-rest-customers-v2-controller.php:279
 #: includes/rest-api/Controllers/Version3/class-wc-rest-customers-controller.php:118
 msgid "Customer password."
 msgstr ""
 
-#: includes/rest-api/Controllers/Version1/class-wc-rest-customers-v1-controller.php:809
+#: includes/rest-api/Controllers/Version1/class-wc-rest-customers-v1-controller.php:811
 msgid "Last order data."
 msgstr ""
 
-#: includes/rest-api/Controllers/Version1/class-wc-rest-customers-v1-controller.php:815
+#: includes/rest-api/Controllers/Version1/class-wc-rest-customers-v1-controller.php:817
 msgid "Last order ID."
 msgstr ""
 
-#: includes/rest-api/Controllers/Version1/class-wc-rest-customers-v1-controller.php:821
+#: includes/rest-api/Controllers/Version1/class-wc-rest-customers-v1-controller.php:823
 msgid "The date of the customer last order, as GMT."
 msgstr ""
 
-#: includes/rest-api/Controllers/Version1/class-wc-rest-customers-v1-controller.php:829
-#: includes/rest-api/Controllers/Version2/class-wc-rest-customers-v2-controller.php:373
+#: includes/rest-api/Controllers/Version1/class-wc-rest-customers-v1-controller.php:831
+#: includes/rest-api/Controllers/Version2/class-wc-rest-customers-v2-controller.php:405
 #: src/Internal/RestApi/Routes/V4/Customers/CustomerSchema.php:229
 msgid "Quantity of orders made by the customer."
 msgstr ""
 
-#: includes/rest-api/Controllers/Version1/class-wc-rest-customers-v1-controller.php:835
-#: includes/rest-api/Controllers/Version2/class-wc-rest-customers-v2-controller.php:379
+#: includes/rest-api/Controllers/Version1/class-wc-rest-customers-v1-controller.php:837
+#: includes/rest-api/Controllers/Version2/class-wc-rest-customers-v2-controller.php:411
 #: src/Internal/RestApi/Routes/V4/Customers/CustomerSchema.php:235
 msgid "Total amount spent."
 msgstr ""
 
-#: includes/rest-api/Controllers/Version1/class-wc-rest-customers-v1-controller.php:841
-#: includes/rest-api/Controllers/Version2/class-wc-rest-customers-v2-controller.php:385
+#: includes/rest-api/Controllers/Version1/class-wc-rest-customers-v1-controller.php:843
+#: includes/rest-api/Controllers/Version2/class-wc-rest-customers-v2-controller.php:417
 #: includes/rest-api/Controllers/Version3/class-wc-rest-customers-controller.php:249
 #: src/Internal/RestApi/Routes/V4/Customers/CustomerSchema.php:241
 msgid "Avatar URL."
 msgstr ""
 
-#: includes/rest-api/Controllers/Version1/class-wc-rest-customers-v1-controller.php:847
-#: includes/rest-api/Controllers/Version2/class-wc-rest-customers-v2-controller.php:252
+#: includes/rest-api/Controllers/Version1/class-wc-rest-customers-v1-controller.php:849
+#: includes/rest-api/Controllers/Version2/class-wc-rest-customers-v2-controller.php:284
 #: includes/rest-api/Controllers/Version3/class-wc-rest-customers-controller.php:123
 #: src/Internal/RestApi/Routes/V4/Customers/CustomerSchema.php:103
 msgid "List of billing address data."
 msgstr ""
 
-#: includes/rest-api/Controllers/Version1/class-wc-rest-customers-v1-controller.php:852
-#: includes/rest-api/Controllers/Version1/class-wc-rest-customers-v1-controller.php:915
+#: includes/rest-api/Controllers/Version1/class-wc-rest-customers-v1-controller.php:854
+#: includes/rest-api/Controllers/Version1/class-wc-rest-customers-v1-controller.php:917
 #: includes/rest-api/Controllers/Version1/class-wc-rest-orders-v1-controller.php:1172
 #: includes/rest-api/Controllers/Version1/class-wc-rest-orders-v1-controller.php:1235
-#: includes/rest-api/Controllers/Version2/class-wc-rest-customers-v2-controller.php:257
-#: includes/rest-api/Controllers/Version2/class-wc-rest-customers-v2-controller.php:320
+#: includes/rest-api/Controllers/Version2/class-wc-rest-customers-v2-controller.php:289
+#: includes/rest-api/Controllers/Version2/class-wc-rest-customers-v2-controller.php:352
 #: includes/rest-api/Controllers/Version2/class-wc-rest-orders-v2-controller.php:1403
 #: includes/rest-api/Controllers/Version2/class-wc-rest-orders-v2-controller.php:1466
 #: includes/rest-api/Controllers/Version3/class-wc-rest-customers-controller.php:128
@@ -29015,12 +29039,12 @@ msgstr ""
 msgid "First name."
 msgstr ""
 
-#: includes/rest-api/Controllers/Version1/class-wc-rest-customers-v1-controller.php:857
-#: includes/rest-api/Controllers/Version1/class-wc-rest-customers-v1-controller.php:920
+#: includes/rest-api/Controllers/Version1/class-wc-rest-customers-v1-controller.php:859
+#: includes/rest-api/Controllers/Version1/class-wc-rest-customers-v1-controller.php:922
 #: includes/rest-api/Controllers/Version1/class-wc-rest-orders-v1-controller.php:1177
 #: includes/rest-api/Controllers/Version1/class-wc-rest-orders-v1-controller.php:1240
-#: includes/rest-api/Controllers/Version2/class-wc-rest-customers-v2-controller.php:262
-#: includes/rest-api/Controllers/Version2/class-wc-rest-customers-v2-controller.php:325
+#: includes/rest-api/Controllers/Version2/class-wc-rest-customers-v2-controller.php:294
+#: includes/rest-api/Controllers/Version2/class-wc-rest-customers-v2-controller.php:357
 #: includes/rest-api/Controllers/Version2/class-wc-rest-orders-v2-controller.php:1408
 #: includes/rest-api/Controllers/Version2/class-wc-rest-orders-v2-controller.php:1471
 #: includes/rest-api/Controllers/Version3/class-wc-rest-customers-controller.php:133
@@ -29033,12 +29057,12 @@ msgstr ""
 msgid "Last name."
 msgstr ""
 
-#: includes/rest-api/Controllers/Version1/class-wc-rest-customers-v1-controller.php:862
-#: includes/rest-api/Controllers/Version1/class-wc-rest-customers-v1-controller.php:925
+#: includes/rest-api/Controllers/Version1/class-wc-rest-customers-v1-controller.php:864
+#: includes/rest-api/Controllers/Version1/class-wc-rest-customers-v1-controller.php:927
 #: includes/rest-api/Controllers/Version1/class-wc-rest-orders-v1-controller.php:1182
 #: includes/rest-api/Controllers/Version1/class-wc-rest-orders-v1-controller.php:1245
-#: includes/rest-api/Controllers/Version2/class-wc-rest-customers-v2-controller.php:267
-#: includes/rest-api/Controllers/Version2/class-wc-rest-customers-v2-controller.php:330
+#: includes/rest-api/Controllers/Version2/class-wc-rest-customers-v2-controller.php:299
+#: includes/rest-api/Controllers/Version2/class-wc-rest-customers-v2-controller.php:362
 #: includes/rest-api/Controllers/Version2/class-wc-rest-orders-v2-controller.php:1413
 #: includes/rest-api/Controllers/Version2/class-wc-rest-orders-v2-controller.php:1476
 #: includes/rest-api/Controllers/Version3/class-wc-rest-customers-controller.php:138
@@ -29050,27 +29074,27 @@ msgstr ""
 msgid "Company name."
 msgstr ""
 
-#: includes/rest-api/Controllers/Version1/class-wc-rest-customers-v1-controller.php:867
-#: includes/rest-api/Controllers/Version1/class-wc-rest-customers-v1-controller.php:930
+#: includes/rest-api/Controllers/Version1/class-wc-rest-customers-v1-controller.php:869
+#: includes/rest-api/Controllers/Version1/class-wc-rest-customers-v1-controller.php:932
 #: includes/rest-api/Controllers/Version1/class-wc-rest-orders-v1-controller.php:1187
 #: includes/rest-api/Controllers/Version1/class-wc-rest-orders-v1-controller.php:1250
 msgid "Address line 1."
 msgstr ""
 
-#: includes/rest-api/Controllers/Version1/class-wc-rest-customers-v1-controller.php:872
-#: includes/rest-api/Controllers/Version1/class-wc-rest-customers-v1-controller.php:935
+#: includes/rest-api/Controllers/Version1/class-wc-rest-customers-v1-controller.php:874
+#: includes/rest-api/Controllers/Version1/class-wc-rest-customers-v1-controller.php:937
 #: includes/rest-api/Controllers/Version1/class-wc-rest-orders-v1-controller.php:1192
 #: includes/rest-api/Controllers/Version1/class-wc-rest-orders-v1-controller.php:1255
 msgid "Address line 2."
 msgstr ""
 
-#: includes/rest-api/Controllers/Version1/class-wc-rest-customers-v1-controller.php:877
-#: includes/rest-api/Controllers/Version1/class-wc-rest-customers-v1-controller.php:940
+#: includes/rest-api/Controllers/Version1/class-wc-rest-customers-v1-controller.php:879
+#: includes/rest-api/Controllers/Version1/class-wc-rest-customers-v1-controller.php:942
 #: includes/rest-api/Controllers/Version1/class-wc-rest-orders-v1-controller.php:1197
 #: includes/rest-api/Controllers/Version1/class-wc-rest-orders-v1-controller.php:1260
 #: includes/rest-api/Controllers/Version1/class-wc-rest-taxes-v1-controller.php:672
-#: includes/rest-api/Controllers/Version2/class-wc-rest-customers-v2-controller.php:282
-#: includes/rest-api/Controllers/Version2/class-wc-rest-customers-v2-controller.php:345
+#: includes/rest-api/Controllers/Version2/class-wc-rest-customers-v2-controller.php:314
+#: includes/rest-api/Controllers/Version2/class-wc-rest-customers-v2-controller.php:377
 #: includes/rest-api/Controllers/Version2/class-wc-rest-orders-v2-controller.php:1428
 #: includes/rest-api/Controllers/Version2/class-wc-rest-orders-v2-controller.php:1491
 #: includes/rest-api/Controllers/Version3/class-wc-rest-customers-controller.php:153
@@ -29082,12 +29106,12 @@ msgstr ""
 msgid "City name."
 msgstr ""
 
-#: includes/rest-api/Controllers/Version1/class-wc-rest-customers-v1-controller.php:882
-#: includes/rest-api/Controllers/Version1/class-wc-rest-customers-v1-controller.php:945
+#: includes/rest-api/Controllers/Version1/class-wc-rest-customers-v1-controller.php:884
+#: includes/rest-api/Controllers/Version1/class-wc-rest-customers-v1-controller.php:947
 #: includes/rest-api/Controllers/Version1/class-wc-rest-orders-v1-controller.php:1202
 #: includes/rest-api/Controllers/Version1/class-wc-rest-orders-v1-controller.php:1265
-#: includes/rest-api/Controllers/Version2/class-wc-rest-customers-v2-controller.php:287
-#: includes/rest-api/Controllers/Version2/class-wc-rest-customers-v2-controller.php:350
+#: includes/rest-api/Controllers/Version2/class-wc-rest-customers-v2-controller.php:319
+#: includes/rest-api/Controllers/Version2/class-wc-rest-customers-v2-controller.php:382
 #: includes/rest-api/Controllers/Version2/class-wc-rest-orders-v2-controller.php:1433
 #: includes/rest-api/Controllers/Version2/class-wc-rest-orders-v2-controller.php:1496
 #: includes/rest-api/Controllers/Version3/class-wc-rest-customers-controller.php:158
@@ -29099,12 +29123,12 @@ msgstr ""
 msgid "ISO code or name of the state, province or district."
 msgstr ""
 
-#: includes/rest-api/Controllers/Version1/class-wc-rest-customers-v1-controller.php:887
-#: includes/rest-api/Controllers/Version1/class-wc-rest-customers-v1-controller.php:950
+#: includes/rest-api/Controllers/Version1/class-wc-rest-customers-v1-controller.php:889
+#: includes/rest-api/Controllers/Version1/class-wc-rest-customers-v1-controller.php:952
 #: includes/rest-api/Controllers/Version1/class-wc-rest-orders-v1-controller.php:1207
 #: includes/rest-api/Controllers/Version1/class-wc-rest-orders-v1-controller.php:1270
-#: includes/rest-api/Controllers/Version2/class-wc-rest-customers-v2-controller.php:292
-#: includes/rest-api/Controllers/Version2/class-wc-rest-customers-v2-controller.php:355
+#: includes/rest-api/Controllers/Version2/class-wc-rest-customers-v2-controller.php:324
+#: includes/rest-api/Controllers/Version2/class-wc-rest-customers-v2-controller.php:387
 #: includes/rest-api/Controllers/Version2/class-wc-rest-orders-v2-controller.php:1438
 #: includes/rest-api/Controllers/Version2/class-wc-rest-orders-v2-controller.php:1501
 #: includes/rest-api/Controllers/Version3/class-wc-rest-customers-controller.php:163
@@ -29117,10 +29141,10 @@ msgstr ""
 msgid "Postal code."
 msgstr ""
 
-#: includes/rest-api/Controllers/Version1/class-wc-rest-customers-v1-controller.php:892
-#: includes/rest-api/Controllers/Version1/class-wc-rest-customers-v1-controller.php:955
-#: includes/rest-api/Controllers/Version2/class-wc-rest-customers-v2-controller.php:297
-#: includes/rest-api/Controllers/Version2/class-wc-rest-customers-v2-controller.php:360
+#: includes/rest-api/Controllers/Version1/class-wc-rest-customers-v1-controller.php:894
+#: includes/rest-api/Controllers/Version1/class-wc-rest-customers-v1-controller.php:957
+#: includes/rest-api/Controllers/Version2/class-wc-rest-customers-v2-controller.php:329
+#: includes/rest-api/Controllers/Version2/class-wc-rest-customers-v2-controller.php:392
 #: includes/rest-api/Controllers/Version3/class-wc-rest-customers-controller.php:168
 #: includes/rest-api/Controllers/Version3/class-wc-rest-customers-controller.php:231
 #: src/Internal/RestApi/Routes/V4/Customers/CustomerSchema.php:148
@@ -29128,9 +29152,9 @@ msgstr ""
 msgid "ISO code of the country."
 msgstr ""
 
-#: includes/rest-api/Controllers/Version1/class-wc-rest-customers-v1-controller.php:897
+#: includes/rest-api/Controllers/Version1/class-wc-rest-customers-v1-controller.php:899
 #: includes/rest-api/Controllers/Version1/class-wc-rest-orders-v1-controller.php:1217
-#: includes/rest-api/Controllers/Version2/class-wc-rest-customers-v2-controller.php:302
+#: includes/rest-api/Controllers/Version2/class-wc-rest-customers-v2-controller.php:334
 #: includes/rest-api/Controllers/Version2/class-wc-rest-orders-v2-controller.php:1448
 #: includes/rest-api/Controllers/Version3/class-wc-rest-customers-controller.php:173
 #: src/Admin/API/Reports/Customers/Controller.php:368
@@ -29139,9 +29163,9 @@ msgstr ""
 msgid "Email address."
 msgstr ""
 
-#: includes/rest-api/Controllers/Version1/class-wc-rest-customers-v1-controller.php:903
+#: includes/rest-api/Controllers/Version1/class-wc-rest-customers-v1-controller.php:905
 #: includes/rest-api/Controllers/Version1/class-wc-rest-orders-v1-controller.php:1223
-#: includes/rest-api/Controllers/Version2/class-wc-rest-customers-v2-controller.php:308
+#: includes/rest-api/Controllers/Version2/class-wc-rest-customers-v2-controller.php:340
 #: includes/rest-api/Controllers/Version2/class-wc-rest-orders-v2-controller.php:1454
 #: includes/rest-api/Controllers/Version3/class-wc-rest-customers-controller.php:179
 #: includes/rest-api/Controllers/Version3/class-wc-rest-customers-controller.php:236
@@ -29152,14 +29176,14 @@ msgstr ""
 msgid "Phone number."
 msgstr ""
 
-#: includes/rest-api/Controllers/Version1/class-wc-rest-customers-v1-controller.php:910
-#: includes/rest-api/Controllers/Version2/class-wc-rest-customers-v2-controller.php:315
+#: includes/rest-api/Controllers/Version1/class-wc-rest-customers-v1-controller.php:912
+#: includes/rest-api/Controllers/Version2/class-wc-rest-customers-v2-controller.php:347
 #: includes/rest-api/Controllers/Version3/class-wc-rest-customers-controller.php:186
 #: src/Internal/RestApi/Routes/V4/Customers/CustomerSchema.php:166
 msgid "List of shipping address data."
 msgstr ""
 
-#: includes/rest-api/Controllers/Version1/class-wc-rest-customers-v1-controller.php:989
+#: includes/rest-api/Controllers/Version1/class-wc-rest-customers-v1-controller.php:991
 #: includes/rest-api/Controllers/Version1/class-wc-rest-webhooks-v1-controller.php:744
 #: includes/rest-api/Controllers/Version3/class-wc-rest-crud-controller.php:647
 #: includes/rest-api/Controllers/Version3/class-wc-rest-posts-controller.php:636
@@ -29172,13 +29196,13 @@ msgstr ""
 msgid "Ensure result set excludes specific IDs."
 msgstr ""
 
-#: includes/rest-api/Controllers/Version1/class-wc-rest-customers-v1-controller.php:998
+#: includes/rest-api/Controllers/Version1/class-wc-rest-customers-v1-controller.php:1000
 #: includes/rest-api/Controllers/Version3/class-wc-rest-product-reviews-controller.php:1065
 #: src/Internal/RestApi/Routes/V4/Customers/CollectionQuery.php:65
 msgid "Limit result set to specific IDs."
 msgstr ""
 
-#: includes/rest-api/Controllers/Version1/class-wc-rest-customers-v1-controller.php:1007
+#: includes/rest-api/Controllers/Version1/class-wc-rest-customers-v1-controller.php:1009
 #: includes/rest-api/Controllers/Version1/class-wc-rest-taxes-v1-controller.php:750
 #: includes/rest-api/Controllers/Version3/class-wc-rest-crud-controller.php:665
 #: includes/rest-api/Controllers/Version3/class-wc-rest-posts-controller.php:654
@@ -29189,7 +29213,7 @@ msgstr ""
 msgid "Offset the result set by a specific number of items."
 msgstr ""
 
-#: includes/rest-api/Controllers/Version1/class-wc-rest-customers-v1-controller.php:1014
+#: includes/rest-api/Controllers/Version1/class-wc-rest-customers-v1-controller.php:1016
 #: includes/rest-api/Controllers/Version1/class-wc-rest-taxes-v1-controller.php:757
 #: includes/rest-api/Controllers/Version1/class-wc-rest-webhooks-v1-controller.php:768
 #: includes/rest-api/Controllers/Version3/class-wc-rest-crud-controller.php:671
@@ -29206,7 +29230,7 @@ msgstr ""
 msgid "Order sort attribute ascending or descending."
 msgstr ""
 
-#: includes/rest-api/Controllers/Version1/class-wc-rest-customers-v1-controller.php:1022
+#: includes/rest-api/Controllers/Version1/class-wc-rest-customers-v1-controller.php:1024
 #: includes/rest-api/Controllers/Version1/class-wc-rest-taxes-v1-controller.php:765
 #: includes/rest-api/Controllers/Version1/class-wc-rest-webhooks-v1-controller.php:775
 #: includes/rest-api/Controllers/Version3/class-wc-rest-crud-controller.php:678
@@ -29222,11 +29246,11 @@ msgstr ""
 msgid "Sort collection by object attribute."
 msgstr ""
 
-#: includes/rest-api/Controllers/Version1/class-wc-rest-customers-v1-controller.php:1034
+#: includes/rest-api/Controllers/Version1/class-wc-rest-customers-v1-controller.php:1036
 msgid "Limit result set to resources with a specific email."
 msgstr ""
 
-#: includes/rest-api/Controllers/Version1/class-wc-rest-customers-v1-controller.php:1040
+#: includes/rest-api/Controllers/Version1/class-wc-rest-customers-v1-controller.php:1042
 #: src/Internal/RestApi/Routes/V4/Customers/CollectionQuery.php:97
 msgid "Limit result set to resources with a specific role."
 msgstr ""
@@ -29524,7 +29548,7 @@ msgstr ""
 #: includes/rest-api/Controllers/Version1/class-wc-rest-order-refunds-v1-controller.php:483
 #: includes/rest-api/Controllers/Version1/class-wc-rest-orders-v1-controller.php:1456
 #: includes/rest-api/Controllers/Version2/class-wc-rest-coupons-v2-controller.php:556
-#: includes/rest-api/Controllers/Version2/class-wc-rest-customers-v2-controller.php:404
+#: includes/rest-api/Controllers/Version2/class-wc-rest-customers-v2-controller.php:436
 #: includes/rest-api/Controllers/Version2/class-wc-rest-order-refunds-v2-controller.php:433
 #: includes/rest-api/Controllers/Version2/class-wc-rest-order-refunds-v2-controller.php:557
 #: includes/rest-api/Controllers/Version2/class-wc-rest-order-refunds-v2-controller.php:650
@@ -29557,7 +29581,7 @@ msgstr ""
 #: includes/rest-api/Controllers/Version1/class-wc-rest-order-refunds-v1-controller.php:495
 #: includes/rest-api/Controllers/Version1/class-wc-rest-orders-v1-controller.php:1468
 #: includes/rest-api/Controllers/Version2/class-wc-rest-coupons-v2-controller.php:561
-#: includes/rest-api/Controllers/Version2/class-wc-rest-customers-v2-controller.php:409
+#: includes/rest-api/Controllers/Version2/class-wc-rest-customers-v2-controller.php:441
 #: includes/rest-api/Controllers/Version2/class-wc-rest-order-refunds-v2-controller.php:438
 #: includes/rest-api/Controllers/Version2/class-wc-rest-order-refunds-v2-controller.php:563
 #: includes/rest-api/Controllers/Version2/class-wc-rest-order-refunds-v2-controller.php:655
@@ -31569,7 +31593,7 @@ msgid "The date the coupon expires, as GMT."
 msgstr ""
 
 #: includes/rest-api/Controllers/Version2/class-wc-rest-coupons-v2-controller.php:543
-#: includes/rest-api/Controllers/Version2/class-wc-rest-customers-v2-controller.php:391
+#: includes/rest-api/Controllers/Version2/class-wc-rest-customers-v2-controller.php:423
 #: includes/rest-api/Controllers/Version2/class-wc-rest-order-refunds-v2-controller.php:420
 #: includes/rest-api/Controllers/Version2/class-wc-rest-order-refunds-v2-controller.php:543
 #: includes/rest-api/Controllers/Version2/class-wc-rest-order-refunds-v2-controller.php:637
@@ -31594,7 +31618,7 @@ msgid "Meta data."
 msgstr ""
 
 #: includes/rest-api/Controllers/Version2/class-wc-rest-coupons-v2-controller.php:550
-#: includes/rest-api/Controllers/Version2/class-wc-rest-customers-v2-controller.php:398
+#: includes/rest-api/Controllers/Version2/class-wc-rest-customers-v2-controller.php:430
 #: includes/rest-api/Controllers/Version2/class-wc-rest-order-refunds-v2-controller.php:427
 #: includes/rest-api/Controllers/Version2/class-wc-rest-order-refunds-v2-controller.php:551
 #: includes/rest-api/Controllers/Version2/class-wc-rest-order-refunds-v2-controller.php:644
@@ -31627,25 +31651,25 @@ msgstr ""
 msgid "The date when download access expires, as GMT."
 msgstr ""
 
-#: includes/rest-api/Controllers/Version2/class-wc-rest-customers-v2-controller.php:187
+#: includes/rest-api/Controllers/Version2/class-wc-rest-customers-v2-controller.php:219
 #: includes/rest-api/Controllers/Version3/class-wc-rest-customers-controller.php:58
 #: src/Internal/RestApi/Routes/V4/Customers/CustomerSchema.php:43
 msgid "The date the customer was created, in the site's timezone."
 msgstr ""
 
-#: includes/rest-api/Controllers/Version2/class-wc-rest-customers-v2-controller.php:199
+#: includes/rest-api/Controllers/Version2/class-wc-rest-customers-v2-controller.php:231
 #: includes/rest-api/Controllers/Version3/class-wc-rest-customers-controller.php:70
 #: src/Internal/RestApi/Routes/V4/Customers/CustomerSchema.php:55
 msgid "The date the customer was last modified, in the site's timezone."
 msgstr ""
 
-#: includes/rest-api/Controllers/Version2/class-wc-rest-customers-v2-controller.php:233
+#: includes/rest-api/Controllers/Version2/class-wc-rest-customers-v2-controller.php:265
 #: includes/rest-api/Controllers/Version3/class-wc-rest-customers-controller.php:104
 #: src/Internal/RestApi/Routes/V4/Customers/CustomerSchema.php:89
 msgid "Customer role."
 msgstr ""
 
-#: includes/rest-api/Controllers/Version2/class-wc-rest-customers-v2-controller.php:367
+#: includes/rest-api/Controllers/Version2/class-wc-rest-customers-v2-controller.php:399
 #: includes/rest-api/Controllers/Version3/class-wc-rest-customers-controller.php:243
 #: src/Internal/RestApi/Routes/V4/Customers/CustomerSchema.php:223
 msgid "Is the customer a paying customer?"
@@ -34368,13 +34392,13 @@ msgstr ""
 
 #. translators: %s: product name
 #: includes/shortcodes/class-wc-shortcode-checkout.php:167
-#: src/StoreApi/Utilities/OrderController.php:1263
+#: src/StoreApi/Utilities/OrderController.php:1295
 #, php-format
 msgid "Sorry, \"%s\" is no longer in stock so this order cannot be paid for. We apologize for any inconvenience caused."
 msgstr ""
 
 #: includes/shortcodes/class-wc-shortcode-checkout.php:368
-#: includes/shortcodes/class-wc-shortcode-order-tracking.php:59
+#: includes/shortcodes/class-wc-shortcode-order-tracking.php:67
 msgid "Please log in to your account to view this order."
 msgstr ""
 
@@ -34427,18 +34451,18 @@ msgstr ""
 msgid "This key is invalid or has already been used. Please reset your password again if needed."
 msgstr ""
 
-#: includes/shortcodes/class-wc-shortcode-order-tracking.php:48
+#: includes/shortcodes/class-wc-shortcode-order-tracking.php:50
 msgid "Please enter a valid order ID"
 msgstr ""
 
-#: includes/shortcodes/class-wc-shortcode-order-tracking.php:50
+#: includes/shortcodes/class-wc-shortcode-order-tracking.php:52
 #: assets/client/blocks/checkout.js:14
 #: assets/client/blocks/wc-block-library.js:150
 #: assets/client/blocks/wc-cart-checkout-base-frontend.js:21
 msgid "Please enter a valid email address"
 msgstr ""
 
-#: includes/shortcodes/class-wc-shortcode-order-tracking.php:87
+#: includes/shortcodes/class-wc-shortcode-order-tracking.php:95
 msgid "Sorry, the order could not be found. Please contact us if you are having difficulty finding your order details."
 msgstr ""
 
@@ -36493,7 +36517,7 @@ msgstr ""
 
 #: packages/email-editor/src/Engine/class-send-preview-email.php:95
 #: src/Internal/Admin/Orders/ListTable.php:1165
-#: src/Internal/EmailEditor/Integration.php:601
+#: src/Internal/EmailEditor/Integration.php:604
 #: assets/client/admin/chunks/launch-store.js:1
 #: assets/client/admin/chunks/settings-email-listing.js:1
 msgid "Preview"
@@ -37014,7 +37038,7 @@ msgstr ""
 msgid "IP address."
 msgstr ""
 
-#: src/Admin/API/Experiments.php:65
+#: src/Admin/API/Experiments.php:75
 msgid "Sorry, experiment_name is required."
 msgstr ""
 
@@ -41200,7 +41224,7 @@ msgstr ""
 #: src/Gateways/PayPal/Notices.php:149
 #: src/Gateways/PayPal/Notices.php:183
 #: src/Gateways/PayPal/Notices.php:218
-#: src/Internal/MCP/McpAdapterVersionNotice.php:99
+#: src/Internal/MCP/McpAdapterVersionNotice.php:125
 #: src/Internal/MCP/McpEndpointRemoval.php:189
 #: src/Internal/ShopperLists/ShopperListRenderer.php:255
 #: templates/order/customer-review-order.php:124
@@ -42234,7 +42258,7 @@ msgstr ""
 #. translators: %s Field label.
 #: src/Blocks/Domain/Services/CheckoutFields.php:779
 #: src/StoreApi/Routes/V1/Checkout.php:334
-#: src/StoreApi/Utilities/OrderController.php:944
+#: src/StoreApi/Utilities/OrderController.php:976
 #, php-format
 msgid "%s is required"
 msgstr ""
@@ -42655,11 +42679,11 @@ msgstr ""
 msgid "No theme is defined for this template."
 msgstr ""
 
-#: src/Blocks/Utils/CartCheckoutUtils.php:431
+#: src/Blocks/Utils/CartCheckoutUtils.php:482
 msgid "International"
 msgstr ""
 
-#: src/Blocks/Utils/CartCheckoutUtils.php:432
+#: src/Blocks/Utils/CartCheckoutUtils.php:483
 msgid "Locations outside all other zones"
 msgstr ""
 
@@ -43098,7 +43122,7 @@ msgid "Compatibility mode disabled."
 msgstr ""
 
 #: src/Gateways/PayPal/Helper.php:322
-#: src/StoreApi/Utilities/OrderController.php:878
+#: src/StoreApi/Utilities/OrderController.php:910
 msgid "shipping address"
 msgstr ""
 
@@ -53450,6 +53474,10 @@ msgstr ""
 msgid "Woo Email Content Pattern"
 msgstr ""
 
+#: src/Internal/EmailEditor/EmailPostsRestController.php:39
+msgid "Sorry, you are not allowed to view emails."
+msgstr ""
+
 #: src/Internal/EmailEditor/EmailTemplates/TemplateApiController.php:54
 msgid "Invalid email address provided for sender settings"
 msgstr ""
@@ -53486,11 +53514,11 @@ msgstr ""
 msgid "Search Emails"
 msgstr ""
 
-#: src/Internal/EmailEditor/Integration.php:641
+#: src/Internal/EmailEditor/Integration.php:644
 msgid "You do not have permission to preview emails."
 msgstr ""
 
-#: src/Internal/EmailEditor/Integration.php:649
+#: src/Internal/EmailEditor/Integration.php:652
 msgid "This email cannot be previewed."
 msgstr ""
 
@@ -53585,11 +53613,11 @@ msgid "Site Title"
 msgstr ""
 
 #: src/Internal/EmailEditor/PersonalizationTags/SiteTagsProvider.php:30
-#: src/Internal/EmailEditor/PersonalizationTags/SiteTagsProvider.php:48
+#: src/Internal/EmailEditor/PersonalizationTags/SiteTagsProvider.php:49
 msgid "Site"
 msgstr ""
 
-#: src/Internal/EmailEditor/PersonalizationTags/SiteTagsProvider.php:46
+#: src/Internal/EmailEditor/PersonalizationTags/SiteTagsProvider.php:47
 msgid "Homepage URL"
 msgstr ""
 
@@ -53600,9 +53628,9 @@ msgstr ""
 #: src/Internal/EmailEditor/PersonalizationTags/StoreTagsProvider.php:28
 #: src/Internal/EmailEditor/PersonalizationTags/StoreTagsProvider.php:46
 #: src/Internal/EmailEditor/PersonalizationTags/StoreTagsProvider.php:60
-#: src/Internal/EmailEditor/PersonalizationTags/StoreTagsProvider.php:78
-#: src/Internal/EmailEditor/PersonalizationTags/StoreTagsProvider.php:92
-#: src/Internal/EmailEditor/PersonalizationTags/StoreTagsProvider.php:106
+#: src/Internal/EmailEditor/PersonalizationTags/StoreTagsProvider.php:79
+#: src/Internal/EmailEditor/PersonalizationTags/StoreTagsProvider.php:94
+#: src/Internal/EmailEditor/PersonalizationTags/StoreTagsProvider.php:108
 msgid "Store"
 msgstr ""
 
@@ -53614,11 +53642,11 @@ msgstr ""
 msgid "Store Name"
 msgstr ""
 
-#: src/Internal/EmailEditor/PersonalizationTags/StoreTagsProvider.php:90
+#: src/Internal/EmailEditor/PersonalizationTags/StoreTagsProvider.php:92
 msgid "My Account URL"
 msgstr ""
 
-#: src/Internal/EmailEditor/PersonalizationTags/StoreTagsProvider.php:104
+#: src/Internal/EmailEditor/PersonalizationTags/StoreTagsProvider.php:106
 msgid "Admin Order Note"
 msgstr ""
 
@@ -54106,24 +54134,18 @@ msgid "Incompatible with '%s'"
 msgstr ""
 
 #. translators: 1: Required MCP Adapter version, 2: Plugin name, 3: Active MCP Adapter version.
-#: src/Internal/MCP/McpAdapterVersionNotice.php:65
+#: src/Internal/MCP/McpAdapterVersionNotice.php:98
 #, php-format
 msgid "WooCommerce abilities need MCP Adapter %1$s or later, but %2$s loads version %3$s. Update %2$s so MCP clients can keep using WooCommerce."
 msgstr ""
 
 #. translators: 1: Required MCP Adapter version, 2: Active MCP Adapter version.
-#: src/Internal/MCP/McpAdapterVersionNotice.php:73
+#: src/Internal/MCP/McpAdapterVersionNotice.php:106
 #, php-format
 msgid "WooCommerce abilities need MCP Adapter %1$s or later, but another plugin loads version %2$s. Update the plugin that includes MCP Adapter so MCP clients can keep using WooCommerce."
 msgstr ""
 
-#. translators: 1: Required MCP Adapter version, 2: Active MCP Adapter version.
-#: src/Internal/MCP/McpAdapterVersionNotice.php:80
-#, php-format
-msgid "WooCommerce abilities need MCP Adapter %1$s or later, but version %2$s is active. Update the MCP Adapter plugin so MCP clients can keep using WooCommerce."
-msgstr ""
-
-#: src/Internal/MCP/McpAdapterVersionNotice.php:88
+#: src/Internal/MCP/McpAdapterVersionNotice.php:114
 msgid "Go to Plugins"
 msgstr ""
 
@@ -54476,80 +54498,80 @@ msgstr ""
 msgid "View page"
 msgstr ""
 
-#: src/Internal/OrderWithdrawal/OrderWithdrawalFormProcessor.php:75
+#: src/Internal/OrderWithdrawal/OrderWithdrawalFormProcessor.php:76
 msgid "We could not verify your request. Please try again."
 msgstr ""
 
-#: src/Internal/OrderWithdrawal/OrderWithdrawalFormProcessor.php:222
+#: src/Internal/OrderWithdrawal/OrderWithdrawalFormProcessor.php:223
 msgid "First name is a required field."
 msgstr ""
 
-#: src/Internal/OrderWithdrawal/OrderWithdrawalFormProcessor.php:226
+#: src/Internal/OrderWithdrawal/OrderWithdrawalFormProcessor.php:227
 msgid "Last name is a required field."
 msgstr ""
 
-#: src/Internal/OrderWithdrawal/OrderWithdrawalFormProcessor.php:230
+#: src/Internal/OrderWithdrawal/OrderWithdrawalFormProcessor.php:231
 msgid "Enter a valid email address."
 msgstr ""
 
-#: src/Internal/OrderWithdrawal/OrderWithdrawalFormProcessor.php:234
+#: src/Internal/OrderWithdrawal/OrderWithdrawalFormProcessor.php:235
 msgid "Confirm email address is a required field."
 msgstr ""
 
-#: src/Internal/OrderWithdrawal/OrderWithdrawalFormProcessor.php:236
+#: src/Internal/OrderWithdrawal/OrderWithdrawalFormProcessor.php:237
 msgid "Email addresses do not match."
 msgstr ""
 
-#: src/Internal/OrderWithdrawal/OrderWithdrawalFormProcessor.php:240
+#: src/Internal/OrderWithdrawal/OrderWithdrawalFormProcessor.php:241
 msgid "Order number is a required field."
 msgstr ""
 
-#: src/Internal/OrderWithdrawal/OrderWithdrawalFormProcessor.php:244
+#: src/Internal/OrderWithdrawal/OrderWithdrawalFormProcessor.php:245
 msgid "Choose what you want to withdraw."
 msgstr ""
 
-#: src/Internal/OrderWithdrawal/OrderWithdrawalFormProcessor.php:248
+#: src/Internal/OrderWithdrawal/OrderWithdrawalFormProcessor.php:249
 msgid "List the specific items you want to withdraw."
 msgstr ""
 
-#: src/Internal/OrderWithdrawal/OrderWithdrawalFormProcessor.php:278
+#: src/Internal/OrderWithdrawal/OrderWithdrawalFormProcessor.php:279
 msgid "We could not submit your withdrawal request. Please try again or contact us if the problem continues."
 msgstr ""
 
-#: src/Internal/OrderWithdrawal/OrderWithdrawalFormProcessor.php:287
+#: src/Internal/OrderWithdrawal/OrderWithdrawalFormProcessor.php:288
 msgid "A withdrawal request has already been submitted for this order. Please contact us if you need help or want to make changes."
 msgstr ""
 
 #. translators: %d: number of seconds before another withdrawal request can be submitted.
-#: src/Internal/OrderWithdrawal/OrderWithdrawalFormProcessor.php:298
+#: src/Internal/OrderWithdrawal/OrderWithdrawalFormProcessor.php:299
 #, php-format
 msgid "We could not submit your withdrawal request. Please try again in %d seconds or contact us if the problem continues."
 msgstr ""
 
-#: src/Internal/OrderWithdrawal/OrderWithdrawalFormProcessor.php:324
+#: src/Internal/OrderWithdrawal/OrderWithdrawalFormProcessor.php:325
 msgid "Please wait before submitting another withdrawal request."
 msgstr ""
 
 #. translators: %s: withdrawal type label.
-#: src/Internal/OrderWithdrawal/OrderWithdrawalFormProcessor.php:478
+#: src/Internal/OrderWithdrawal/OrderWithdrawalFormProcessor.php:486
 #, php-format
 msgid "Order withdrawal requested. Withdrawal type: %s."
 msgstr ""
 
 #. translators: %s: order number.
-#: src/Internal/OrderWithdrawal/OrderWithdrawalFormProcessor.php:500
+#: src/Internal/OrderWithdrawal/OrderWithdrawalFormProcessor.php:508
 #, php-format
 msgid "A customer submitted an order withdrawal request for order #%s. Review the matched order to confirm the request details."
 msgstr ""
 
 #. translators: %s: order number.
-#: src/Internal/OrderWithdrawal/OrderWithdrawalFormProcessor.php:512
+#: src/Internal/OrderWithdrawal/OrderWithdrawalFormProcessor.php:520
 #, php-format
 msgid "Order withdrawal request for #%s"
 msgstr ""
 
 #. translators: 1: number of days since the order was placed. 2: length of the withdrawal window in days.
-#: src/Internal/OrderWithdrawal/OrderWithdrawalFormProcessor.php:583
+#: src/Internal/OrderWithdrawal/OrderWithdrawalFormProcessor.php:591
 #, php-format
 msgid "This order is older than %1$d days. Only orders within %2$d days of delivery are eligible for withdrawal."
 msgstr ""
@@ -55207,7 +55229,7 @@ msgid "Platform"
 msgstr ""
 
 #: src/Internal/PushNotifications/Controllers/PushTokenRestController.php:548
-#: src/Internal/PushNotifications/PushNotifications.php:146
+#: src/Internal/PushNotifications/PushNotifications.php:149
 msgid "Push Token"
 msgstr ""
 
@@ -55227,7 +55249,7 @@ msgstr ""
 msgid "Latest Unix timestamp to include. Defaults to now."
 msgstr ""
 
-#: src/Internal/PushNotifications/PushNotifications.php:145
+#: src/Internal/PushNotifications/PushNotifications.php:148
 msgid "Push Tokens"
 msgstr ""
 
@@ -57648,7 +57670,7 @@ msgstr ""
 msgid "The change might not have been saved because another change ran at the same time. Check it and try again."
 msgstr ""
 
-#: src/Internal/Utilities/FilesystemUtil.php:312
+#: src/Internal/Utilities/FilesystemUtil.php:307
 msgid "File path is not a valid upload path."
 msgstr ""
 
@@ -58004,7 +58026,7 @@ msgid "Unique identifier (key) for the cart item to update."
 msgstr ""
 
 #: src/StoreApi/Routes/V1/Checkout.php:99
-#: src/StoreApi/Routes/V1/CheckoutOrder.php:71
+#: src/StoreApi/Routes/V1/CheckoutOrder.php:74
 msgid "Data to pass through to the payment method when processing payment."
 msgstr ""
 
@@ -58061,17 +58083,17 @@ msgstr ""
 msgid "Your cart changed during checkout. Please review it and try again."
 msgstr ""
 
-#: src/StoreApi/Routes/V1/CheckoutOrder.php:157
+#: src/StoreApi/Routes/V1/CheckoutOrder.php:164
 msgid "This order cannot be paid for."
 msgstr ""
 
-#: src/StoreApi/Routes/V1/CheckoutOrder.php:302
-#: src/StoreApi/Utilities/CheckoutTrait.php:296
+#: src/StoreApi/Routes/V1/CheckoutOrder.php:326
+#: src/StoreApi/Utilities/CheckoutTrait.php:322
 msgid "No payment method provided."
 msgstr ""
 
 #. Translators: %s Payment method ID.
-#: src/StoreApi/Routes/V1/CheckoutOrder.php:316
+#: src/StoreApi/Routes/V1/CheckoutOrder.php:340
 #, php-format
 msgid "The %s payment gateway is not available."
 msgstr ""
@@ -59760,11 +59782,7 @@ msgstr ""
 msgid "This product cannot be added to the cart."
 msgstr ""
 
-#: src/StoreApi/Utilities/CheckoutTrait.php:80
-msgid "Your order could not be saved. Please try again."
-msgstr ""
-
-#: src/StoreApi/Utilities/CheckoutTrait.php:164
+#: src/StoreApi/Utilities/CheckoutTrait.php:190
 msgid "Invalid payment result received from payment method."
 msgstr ""
 
@@ -59774,15 +59792,16 @@ msgstr ""
 msgid "Pickup location for %s"
 msgstr ""
 
-#: src/StoreApi/Utilities/OrderAuthorizationTrait.php:40
+#: src/StoreApi/Utilities/OrderAuthorizationTrait.php:41
 msgid "This order belongs to a different customer."
 msgstr ""
 
-#: src/StoreApi/Utilities/OrderAuthorizationTrait.php:76
+#: src/StoreApi/Utilities/OrderAuthorizationTrait.php:77
 msgid "No billing email provided."
 msgstr ""
 
-#: src/StoreApi/Utilities/OrderAuthorizationTrait.php:83
+#: src/StoreApi/Utilities/OrderAuthorizationTrait.php:84
+#: src/StoreApi/Utilities/OrderAuthorizationTrait.php:91
 msgid "Invalid billing email provided."
 msgstr ""
 
@@ -59803,56 +59822,56 @@ msgid "Sorry, the address on this order cannot be changed because the tax was ca
 msgstr ""
 
 #. translators: %1$s Coupon codes, %2$s Reason
-#: src/StoreApi/Utilities/OrderController.php:720
+#: src/StoreApi/Utilities/OrderController.php:731
 #, php-format
 msgid "\"%1$s\" was removed from the order. %2$s"
 msgstr ""
 
 #. translators: %1$s Coupon codes, %2$s Reason
-#: src/StoreApi/Utilities/OrderController.php:727
+#: src/StoreApi/Utilities/OrderController.php:738
 #, php-format
 msgid "\"%1$s\" was removed from the cart. %2$s"
 msgstr ""
 
 #. translators: %s Coupon codes.
-#: src/StoreApi/Utilities/OrderController.php:734
+#: src/StoreApi/Utilities/OrderController.php:745
 #, php-format
 msgid "Invalid coupons were removed from the order: \"%s\""
 msgstr ""
 
 #. translators: %s Coupon codes.
-#: src/StoreApi/Utilities/OrderController.php:740
+#: src/StoreApi/Utilities/OrderController.php:751
 #, php-format
 msgid "Invalid coupons were removed from the cart: \"%s\""
 msgstr ""
 
-#: src/StoreApi/Utilities/OrderController.php:761
+#: src/StoreApi/Utilities/OrderController.php:793
 msgid "A valid email address is required"
 msgstr ""
 
 #. translators: %s provided email.
-#: src/StoreApi/Utilities/OrderController.php:771
+#: src/StoreApi/Utilities/OrderController.php:803
 #, php-format
 msgid "The provided email address (%s) is not valid—please provide a valid email address"
 msgstr ""
 
 #. translators: %s country name.
-#: src/StoreApi/Utilities/OrderController.php:827
+#: src/StoreApi/Utilities/OrderController.php:859
 #, php-format
 msgid "Sorry, we do not ship orders to the provided country (%s)"
 msgstr ""
 
 #. translators: %s Address type.
-#: src/StoreApi/Utilities/OrderController.php:877
+#: src/StoreApi/Utilities/OrderController.php:909
 #, php-format
 msgid "There was a problem with the provided %s:"
 msgstr ""
 
-#: src/StoreApi/Utilities/OrderController.php:878
+#: src/StoreApi/Utilities/OrderController.php:910
 msgid "billing address"
 msgstr ""
 
-#: src/StoreApi/Utilities/OrderController.php:1142
+#: src/StoreApi/Utilities/OrderController.php:1174
 #: assets/client/blocks/cart.js:2
 #: assets/client/blocks/checkout.js:2
 #: assets/client/blocks/wc-block-library.js:29
@@ -59860,7 +59879,7 @@ msgstr ""
 msgid "Sorry, this order requires a shipping option."
 msgstr ""
 
-#: src/StoreApi/Utilities/OrderController.php:1211
+#: src/StoreApi/Utilities/OrderController.php:1243
 msgid "Invalid order ID or key provided."
 msgstr ""
 
@@ -60194,7 +60213,7 @@ msgstr ""
 msgid "If you have shopped with us before, please enter your details below. If you are a new customer, please proceed to the Billing section."
 msgstr ""
 
-#: templates/checkout/form-pay.php:90
+#: templates/checkout/form-pay.php:93
 msgid "Sorry, it seems that there are no available payment methods for your location. Please contact us if you require assistance or wish to make alternate arrangements."
 msgstr ""
 
